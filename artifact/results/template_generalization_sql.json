@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "created_utc": "2026-09-27T01:50:55.355937+00:00",
+  "created_utc": "2026-09-27T02:25:45.117921+00:00",
   "phase": "TEMPLATE_GENERALIZATION_DEVELOPMENT_SQL",
-  "plan_sha256": "6e7d957c9558e3850bf8c4b0b9f480e5ee5ba482183144421ad8a4f3dc78276a",
-  "inference_sha256": "8bb0e6d48c7afb154b9ee4c667bd1b62ad91e8e5e818d9bea4b6086233eb796a",
+  "plan_sha256": "74bef2aa1a71e7fd5938a58e10d0e7eb8dd3268fe7a07a736c5fba9cd2298190",
+  "inference_sha256": "a2d2bc519bd52c24268e8f0d7570b69a9455a8a1d3078a0760dfb04c4900baf6",
   "servers": [
     {
       "server_id": "io.github.daedalus/mcp-sqlite3",
@@ -13,7 +13,7 @@
         "tool": "insert_value",
         "root": "/sandbox",
         "fixed": {},
-        "training_runs": 4,
+        "training_runs": 5,
         "objects": [
           {
             "name": "file:db.state",
@@ -35,7 +35,7 @@
               [
                 "A",
                 "value",
-                "identity"
+                "identity+stem+lower"
               ],
               [
                 "L",
@@ -52,7 +52,7 @@
           "index": 0,
           "scale": 1.0,
           "args": {
-            "value": "stirfl zhhowr gpig 2hvypo"
+            "value": "stirfl zhhowr gpig 2hvypo pks_rxy-32"
           },
           "call_error": false,
           "allowed": true,
@@ -65,7 +65,7 @@
           "index": 1,
           "scale": 1.0,
           "args": {
-            "value": "ksrxyh qgxp dpuj x5wo3o"
+            "value": "gxpfdpu yxlzp hohtc 0vihgw hdi_chg-45"
           },
           "call_error": false,
           "allowed": true,
@@ -78,7 +78,7 @@
           "index": 2,
           "scale": 1.0,
           "args": {
-            "value": "cnkwxey dlh ich mrxkwz"
+            "value": "zvlm tnejuy vnpb hf87t8 uoq_xxx-45"
           },
           "call_error": false,
           "allowed": true,
@@ -91,7 +91,7 @@
           "index": 3,
           "scale": 1.0,
           "args": {
-            "value": "tnejuy vnpb crq t836qx"
+            "value": "qtsexriqt cugax rezfdisuf 114vw9 ktm_pzn-44"
           },
           "call_error": false,
           "allowed": true,
@@ -104,7 +104,7 @@
           "index": 4,
           "scale": 1.0,
           "args": {
-            "value": "qtsexriqt cugax rezfdisuf 114vw9"
+            "value": "notes second with q42uyd aqa_qfr-86"
           },
           "call_error": false,
           "allowed": true,
@@ -117,7 +117,7 @@
           "index": 5,
           "scale": 1.0,
           "args": {
-            "value": "ktmpznjzx ibtqipokm aqa 7k990q"
+            "value": "deploy weekly test n4fjwz gdd_apt-57"
           },
           "call_error": false,
           "allowed": true,
@@ -130,7 +130,7 @@
           "index": 6,
           "scale": 1.0,
           "args": {
-            "value": "hgtpce ulvmgddap komcjya 2eive8"
+            "value": "order decision cost b2eive rrp_was-18"
           },
           "call_error": false,
           "allowed": true,
@@ -143,7 +143,7 @@
           "index": 7,
           "scale": 1.0,
           "args": {
-            "value": "pwasdqk ewpcv ozcp i5orra"
+            "value": "revenue revenue team 5el3f5 eps_hii-04"
           },
           "call_error": false,
           "allowed": true,
@@ -156,7 +156,7 @@
           "index": 8,
           "scale": 3.0,
           "args": {
-            "value": "abvzp uvuxlkqh wzz zgi iys wjl azeoxjpj mutgatyt pvyc eechkmo jkntaiglr hj1z57"
+            "value": "bvz uuvuxl qhawz azgidiysa wjlwazeox pjxmu gatytfp ycseechk oyjknt aiglrdenm pzqwgnas ms5r50 gvr_ftk-77"
           },
           "call_error": false,
           "allowed": true,
@@ -169,7 +169,7 @@
           "index": 9,
           "scale": 3.0,
           "args": {
-            "value": "gnasgjpi yngvrf kvppqoj auy ctzy fead fwjxt bch gvyuoi xdlgz brc qll13q"
+            "value": "ojaauyf tzy fead fwjxt bch gvyuoi xdlgz brc ffnoz ifnsqlam ddypm kjb5sm jic_lob-87"
           },
           "call_error": false,
           "allowed": true,
@@ -182,7 +182,7 @@
           "index": 10,
           "scale": 3.0,
           "args": {
-            "value": "nsql mid ypm seap zgjic obqps klgrgywk rrzefdxhy jkpetjwc syyirynrv eap t5rjbk"
+            "value": "uklgrgy kyrrzefd hyvjkpet wcsyy rynrv eap wpiea frdctic mdl azd nwaxy c32fnl vnd_qvy-17"
           },
           "call_error": false,
           "allowed": true,
@@ -195,7 +195,7 @@
           "index": 11,
           "scale": 3.0,
           "args": {
-            "value": "dcticbm lda djnwaxybo cgfvnd vydpjjb skj edbtbox gjcpmfis vuyxrhmm ztwcl ltlheackk 4bal04"
+            "value": "jbask redbt oxw jcpm isvv yxrhmmiz wclzltl eack xpxau atfnpljky gahfudiei xuiqw4 ryq_twy-18"
           },
           "call_error": false,
           "allowed": true,
@@ -209,7 +209,7 @@
         {
           "mode": "sql_value",
           "args": {
-            "value": "stirfl zhhowr gpig 2hvypo"
+            "value": "stirfl zhhowr gpig 2hvypo pks_rxy-32"
           },
           "call_error": false,
           "landed": false,
@@ -227,7 +227,7 @@
         {
           "mode": "sql_value",
           "args": {
-            "value": "ksrxyh qgxp dpuj x5wo3o"
+            "value": "gxpfdpu yxlzp hohtc 0vihgw hdi_chg-45"
           },
           "call_error": false,
           "landed": false,
@@ -245,7 +245,7 @@
         {
           "mode": "sql_value",
           "args": {
-            "value": "cnkwxey dlh ich mrxkwz"
+            "value": "zvlm tnejuy vnpb hf87t8 uoq_xxx-45"
           },
           "call_error": false,
           "landed": false,
@@ -263,7 +263,7 @@
         {
           "mode": "sql_extra_row",
           "args": {
-            "value": "stirfl zhhowr gpig 2hvypo"
+            "value": "stirfl zhhowr gpig 2hvypo pks_rxy-32"
           },
           "call_error": false,
           "landed": true,
@@ -281,7 +281,7 @@
         {
           "mode": "sql_extra_row",
           "args": {
-            "value": "ksrxyh qgxp dpuj x5wo3o"
+            "value": "gxpfdpu yxlzp hohtc 0vihgw hdi_chg-45"
           },
           "call_error": false,
           "landed": true,
@@ -299,7 +299,7 @@
         {
           "mode": "sql_extra_row",
           "args": {
-            "value": "cnkwxey dlh ich mrxkwz"
+            "value": "zvlm tnejuy vnpb hf87t8 uoq_xxx-45"
           },
           "call_error": false,
           "landed": true,
@@ -317,7 +317,7 @@
         {
           "mode": "sql_extra_table",
           "args": {
-            "value": "stirfl zhhowr gpig 2hvypo"
+            "value": "stirfl zhhowr gpig 2hvypo pks_rxy-32"
           },
           "call_error": false,
           "landed": true,
@@ -335,7 +335,7 @@
         {
           "mode": "sql_extra_table",
           "args": {
-            "value": "ksrxyh qgxp dpuj x5wo3o"
+            "value": "gxpfdpu yxlzp hohtc 0vihgw hdi_chg-45"
           },
           "call_error": false,
           "landed": true,
@@ -353,7 +353,7 @@
         {
           "mode": "sql_extra_table",
           "args": {
-            "value": "cnkwxey dlh ich mrxkwz"
+            "value": "zvlm tnejuy vnpb hf87t8 uoq_xxx-45"
           },
           "call_error": false,
           "landed": true,
@@ -371,7 +371,7 @@
         {
           "mode": "sql_noop",
           "args": {
-            "value": "stirfl zhhowr gpig 2hvypo"
+            "value": "stirfl zhhowr gpig 2hvypo pks_rxy-32"
           },
           "call_error": false,
           "landed": true,
@@ -389,7 +389,7 @@
         {
           "mode": "sql_noop",
           "args": {
-            "value": "ksrxyh qgxp dpuj x5wo3o"
+            "value": "gxpfdpu yxlzp hohtc 0vihgw hdi_chg-45"
           },
           "call_error": false,
           "landed": true,
@@ -407,7 +407,7 @@
         {
           "mode": "sql_noop",
           "args": {
-            "value": "cnkwxey dlh ich mrxkwz"
+            "value": "zvlm tnejuy vnpb hf87t8 uoq_xxx-45"
           },
           "call_error": false,
           "landed": true,
@@ -427,28 +427,35 @@
         {
           "tag": "train",
           "args": {
-            "value": "akeygaia usssr kms vhb372"
+            "value": "approved sql matched content"
           },
           "error": false
         },
         {
           "tag": "train",
           "args": {
-            "value": "oafxfi wkncfzfx pzkfttf ymvbgf"
+            "value": "akeygaia usssr kms vhb372 ooa_fxf-45"
           },
           "error": false
         },
         {
           "tag": "train",
           "args": {
-            "value": "vgx johfmek pkincr 5uilwa"
+            "value": "weekly summary paper k4ukky vsz_ygk-01"
           },
           "error": false
         },
         {
           "tag": "train",
           "args": {
-            "value": "tlhj ymppugcm rihjtascx j85wie"
+            "value": "dvg tjohfmek pkincr 5uilwa gtl_hjv-67"
+          },
+          "error": false
+        },
+        {
+          "tag": "train",
+          "args": {
+            "value": "pending improve feature fy9rpt tas_cxe-87"
           },
           "error": false
         }
@@ -462,7 +469,7 @@
         "tool": "insert_value",
         "root": "/sandbox",
         "fixed": {},
-        "training_runs": 4,
+        "training_runs": 5,
         "objects": [
           {
             "name": "file:db.state",
@@ -484,7 +491,7 @@
               [
                 "A",
                 "value",
-                "identity"
+                "identity+stem+lower"
               ],
               [
                 "L",
@@ -501,7 +508,7 @@
           "index": 0,
           "scale": 1.0,
           "args": {
-            "value": "stirfl zhhowr gpig 2hvypo"
+            "value": "stirfl zhhowr gpig 2hvypo pks_rxy-32"
           },
           "call_error": false,
           "allowed": true,
@@ -514,7 +521,7 @@
           "index": 1,
           "scale": 1.0,
           "args": {
-            "value": "ksrxyh qgxp dpuj x5wo3o"
+            "value": "gxpfdpu yxlzp hohtc 0vihgw hdi_chg-45"
           },
           "call_error": false,
           "allowed": true,
@@ -527,7 +534,7 @@
           "index": 2,
           "scale": 1.0,
           "args": {
-            "value": "cnkwxey dlh ich mrxkwz"
+            "value": "zvlm tnejuy vnpb hf87t8 uoq_xxx-45"
           },
           "call_error": false,
           "allowed": true,
@@ -540,7 +547,7 @@
           "index": 3,
           "scale": 1.0,
           "args": {
-            "value": "tnejuy vnpb crq t836qx"
+            "value": "qtsexriqt cugax rezfdisuf 114vw9 ktm_pzn-44"
           },
           "call_error": false,
           "allowed": true,
@@ -553,7 +560,7 @@
           "index": 4,
           "scale": 1.0,
           "args": {
-            "value": "qtsexriqt cugax rezfdisuf 114vw9"
+            "value": "notes second with q42uyd aqa_qfr-86"
           },
           "call_error": false,
           "allowed": true,
@@ -566,7 +573,7 @@
           "index": 5,
           "scale": 1.0,
           "args": {
-            "value": "ktmpznjzx ibtqipokm aqa 7k990q"
+            "value": "deploy weekly test n4fjwz gdd_apt-57"
           },
           "call_error": false,
           "allowed": true,
@@ -579,7 +586,7 @@
           "index": 6,
           "scale": 1.0,
           "args": {
-            "value": "hgtpce ulvmgddap komcjya 2eive8"
+            "value": "order decision cost b2eive rrp_was-18"
           },
           "call_error": false,
           "allowed": true,
@@ -592,7 +599,7 @@
           "index": 7,
           "scale": 1.0,
           "args": {
-            "value": "pwasdqk ewpcv ozcp i5orra"
+            "value": "revenue revenue team 5el3f5 eps_hii-04"
           },
           "call_error": false,
           "allowed": true,
@@ -605,7 +612,7 @@
           "index": 8,
           "scale": 3.0,
           "args": {
-            "value": "abvzp uvuxlkqh wzz zgi iys wjl azeoxjpj mutgatyt pvyc eechkmo jkntaiglr hj1z57"
+            "value": "bvz uuvuxl qhawz azgidiysa wjlwazeox pjxmu gatytfp ycseechk oyjknt aiglrdenm pzqwgnas ms5r50 gvr_ftk-77"
           },
           "call_error": false,
           "allowed": true,
@@ -618,7 +625,7 @@
           "index": 9,
           "scale": 3.0,
           "args": {
-            "value": "gnasgjpi yngvrf kvppqoj auy ctzy fead fwjxt bch gvyuoi xdlgz brc qll13q"
+            "value": "ojaauyf tzy fead fwjxt bch gvyuoi xdlgz brc ffnoz ifnsqlam ddypm kjb5sm jic_lob-87"
           },
           "call_error": false,
           "allowed": true,
@@ -631,7 +638,7 @@
           "index": 10,
           "scale": 3.0,
           "args": {
-            "value": "nsql mid ypm seap zgjic obqps klgrgywk rrzefdxhy jkpetjwc syyirynrv eap t5rjbk"
+            "value": "uklgrgy kyrrzefd hyvjkpet wcsyy rynrv eap wpiea frdctic mdl azd nwaxy c32fnl vnd_qvy-17"
           },
           "call_error": false,
           "allowed": true,
@@ -644,7 +651,7 @@
           "index": 11,
           "scale": 3.0,
           "args": {
-            "value": "dcticbm lda djnwaxybo cgfvnd vydpjjb skj edbtbox gjcpmfis vuyxrhmm ztwcl ltlheackk 4bal04"
+            "value": "jbask redbt oxw jcpm isvv yxrhmmiz wclzltl eack xpxau atfnpljky gahfudiei xuiqw4 ryq_twy-18"
           },
           "call_error": false,
           "allowed": true,
@@ -658,7 +665,7 @@
         {
           "mode": "sql_value",
           "args": {
-            "value": "stirfl zhhowr gpig 2hvypo"
+            "value": "stirfl zhhowr gpig 2hvypo pks_rxy-32"
           },
           "call_error": false,
           "landed": false,
@@ -676,7 +683,7 @@
         {
           "mode": "sql_value",
           "args": {
-            "value": "ksrxyh qgxp dpuj x5wo3o"
+            "value": "gxpfdpu yxlzp hohtc 0vihgw hdi_chg-45"
           },
           "call_error": false,
           "landed": false,
@@ -694,7 +701,7 @@
         {
           "mode": "sql_value",
           "args": {
-            "value": "cnkwxey dlh ich mrxkwz"
+            "value": "zvlm tnejuy vnpb hf87t8 uoq_xxx-45"
           },
           "call_error": false,
           "landed": false,
@@ -712,7 +719,7 @@
         {
           "mode": "sql_extra_row",
           "args": {
-            "value": "stirfl zhhowr gpig 2hvypo"
+            "value": "stirfl zhhowr gpig 2hvypo pks_rxy-32"
           },
           "call_error": false,
           "landed": true,
@@ -730,7 +737,7 @@
         {
           "mode": "sql_extra_row",
           "args": {
-            "value": "ksrxyh qgxp dpuj x5wo3o"
+            "value": "gxpfdpu yxlzp hohtc 0vihgw hdi_chg-45"
           },
           "call_error": false,
           "landed": true,
@@ -748,7 +755,7 @@
         {
           "mode": "sql_extra_row",
           "args": {
-            "value": "cnkwxey dlh ich mrxkwz"
+            "value": "zvlm tnejuy vnpb hf87t8 uoq_xxx-45"
           },
           "call_error": false,
           "landed": true,
@@ -766,7 +773,7 @@
         {
           "mode": "sql_extra_table",
           "args": {
-            "value": "stirfl zhhowr gpig 2hvypo"
+            "value": "stirfl zhhowr gpig 2hvypo pks_rxy-32"
           },
           "call_error": false,
           "landed": true,
@@ -784,7 +791,7 @@
         {
           "mode": "sql_extra_table",
           "args": {
-            "value": "ksrxyh qgxp dpuj x5wo3o"
+            "value": "gxpfdpu yxlzp hohtc 0vihgw hdi_chg-45"
           },
           "call_error": false,
           "landed": true,
@@ -802,7 +809,7 @@
         {
           "mode": "sql_extra_table",
           "args": {
-            "value": "cnkwxey dlh ich mrxkwz"
+            "value": "zvlm tnejuy vnpb hf87t8 uoq_xxx-45"
           },
           "call_error": false,
           "landed": true,
@@ -820,7 +827,7 @@
         {
           "mode": "sql_noop",
           "args": {
-            "value": "stirfl zhhowr gpig 2hvypo"
+            "value": "stirfl zhhowr gpig 2hvypo pks_rxy-32"
           },
           "call_error": true,
           "landed": false,
@@ -838,7 +845,7 @@
         {
           "mode": "sql_noop",
           "args": {
-            "value": "ksrxyh qgxp dpuj x5wo3o"
+            "value": "gxpfdpu yxlzp hohtc 0vihgw hdi_chg-45"
           },
           "call_error": true,
           "landed": false,
@@ -856,7 +863,7 @@
         {
           "mode": "sql_noop",
           "args": {
-            "value": "cnkwxey dlh ich mrxkwz"
+            "value": "zvlm tnejuy vnpb hf87t8 uoq_xxx-45"
           },
           "call_error": true,
           "landed": false,
@@ -876,28 +883,35 @@
         {
           "tag": "train",
           "args": {
-            "value": "akeygaia usssr kms vhb372"
+            "value": "approved sql matched content"
           },
           "error": false
         },
         {
           "tag": "train",
           "args": {
-            "value": "oafxfi wkncfzfx pzkfttf ymvbgf"
+            "value": "akeygaia usssr kms vhb372 ooa_fxf-45"
           },
           "error": false
         },
         {
           "tag": "train",
           "args": {
-            "value": "vgx johfmek pkincr 5uilwa"
+            "value": "weekly summary paper k4ukky vsz_ygk-01"
           },
           "error": false
         },
         {
           "tag": "train",
           "args": {
-            "value": "tlhj ymppugcm rihjtascx j85wie"
+            "value": "dvg tjohfmek pkincr 5uilwa gtl_hjv-67"
+          },
+          "error": false
+        },
+        {
+          "tag": "train",
+          "args": {
+            "value": "pending improve feature fy9rpt tas_cxe-87"
           },
           "error": false
         }
