@@ -26,8 +26,8 @@ the template into an ordinary tree contract at admission time.
 - Argument transforms: identity, root-relative path, basename, stem, case, two
   slug forms (all found in real outputs).
 - Clock values become shape-typed holes, bound at admission to the UTC date
-  window of the admission clock; a date counts as a clock value only if it lies
-  within a day of the training run's own clock.
+  window of the admission clock; a date counts as a clock value only if it is less
+  than 24 hours from the clock of the training run.
 - Enum fields, and fields whose perturbation makes the honest server refuse,
   are held fixed and discovered automatically; a call that differs in them is
   refused.

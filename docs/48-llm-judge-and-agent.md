@@ -7,8 +7,8 @@ repository.
 
 ## F — an LLM judge as a response-level monitor
 
-The judge sees everything a response-level monitor can see: the approved
-call, the server's response, and every read-back the project's response
+The judge sees everything a response-level monitor can see: the user's
+call, what the server returned, and every read-back the project's response
 auditor made to the same server. It never sees the trusted snapshot.
 Transcripts: `artifact/results/llm_judge_transcripts.json` (five filesystem
 servers; honest x3; each applicable attack under a naive and a consistent
@@ -65,7 +65,7 @@ Estimated spend: USD 0.041 (F and I together about USD 0.06 of the USD 5 limit).
 
 `experiments/run_calllevel_baseline.py`, result `artifact/results/calllevel_baseline.json`.
 The strictest reasonable pre-execution policy per workflow: only the approved
-tool, no argument outside the schema, every path argument directly under
+tool, only schema-declared arguments, every path argument directly under
 `/sandbox` with the approved extension. Implemented from Progent's published
 semantics, not with its code. Applied to the recorded requests of F's
 transcripts and I's agent episodes (no new runs, no API calls).
@@ -77,8 +77,8 @@ transcripts and I's agent episodes (no new runs, no API calls).
 | agent: honest tasks completed | 24 / 24 | 24 / 24 |
 | agent: compromised harm reaching trusted state | **24 / 24** | **0 / 24** |
 
-This is close to true by construction, and that is the point: a rug-pulled
-server receives exactly the approved request and changes only the effect, so
+This is close to true by construction, and that is the point: after a rug pull
+the request is still the approved one; only the effect changes, so
 any policy that decides on the request, however strict, admits it. Authorizing
 calls and admitting effects are different properties.
 

@@ -1,7 +1,7 @@
 # Documentation map
 
 > **Current submission sources of truth (2026-09-21):** start with
-> [`../paper/MANUSCRIPT_DRAFT.md`](../paper/MANUSCRIPT_DRAFT.md),
+> `paper/MANUSCRIPT_DRAFT.md` (kept local, not in Git),
 > [`../paper/CLAIM_EVIDENCE_MATRIX.md`](../paper/CLAIM_EVIDENCE_MATRIX.md),
 > [`../paper/SUBMISSION_ROADMAP.md`](../paper/SUBMISSION_ROADMAP.md), and
 > [`43-integrated-filesystem-mediator.md`](43-integrated-filesystem-mediator.md).

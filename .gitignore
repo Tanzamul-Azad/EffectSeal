@@ -69,3 +69,7 @@ output/reviews/
 
 # Upstream sources cloned for experiments (pinned by commit in the run records)
 third_party/
+
+# Manuscript drafts and reference ledger stay local (text overlaps the paper)
+paper/MANUSCRIPT_DRAFT.md
+paper/REFERENCE_LEDGER.md
