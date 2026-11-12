@@ -1,6 +1,6 @@
 # EffectSeal defense walkthrough — current 2026-10-09
 
-Narration: `NOTEBOOKLM_SCRIPT_BN.md`; full scope: `paper/CLAIM_EVIDENCE_MATRIX.md`.
+Narration: `docs/presentation/NOTEBOOKLM_SCRIPT_BN.md`; full scope: `paper/CLAIM_EVIDENCE_MATRIX.md`.
 পুরোনো walkthrough `paper/history/`-এ আছে; তার claim IDs আর current নয়।
 
 1. Approved request ও effect কেন আলাদা, Postmark reconstruction দিয়ে বোঝান।

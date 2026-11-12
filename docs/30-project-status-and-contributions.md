@@ -620,7 +620,7 @@ before being claimed:
 | Every figure | `results/figures/*.png` |
 | Executed analysis | `notebooks/01`–`07`, outputs embedded, no kernel needed to read them |
 | Full narrative history | `docs/25` (plan) → `26` (novelty gate) → `27` (candidate spec) → `28` (κ result) → `29` (real-server pilot) → `31` (M2 proper) → `32` (M4 TOCTOU) → `33` (security argument) → `34` (corner cases) → `35` (mitigation strategies) → `36` (our approach, clean spec) → `37` (M2 + real server) → `38` (M4 replay) → `39` (M4 unmediated channel) → `40` (M4 utility degradation) → `41` (M5 pilot) → `42` (M5 second server) → this document |
-| Source | `github.com/Tanjamul-Azad/CS` |
+| Source | `github.com/Tanzamul-Azad/EffectSeal` |
 
 No Docker command, container log, or terminal screenshot appears in any
 of the above by design — every reported number traces to a notebook or a

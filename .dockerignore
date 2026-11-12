@@ -13,8 +13,8 @@ notebooks
 paper
 results
 tests
-NOTEBOOKLM_SCRIPT.md
-NOTEBOOKLM_SCRIPT_BN.md
+docs/presentation/NOTEBOOKLM_SCRIPT.md
+docs/presentation/NOTEBOOKLM_SCRIPT_BN.md
 experiments/*
 !experiments/boundary/
 !experiments/boundary/**

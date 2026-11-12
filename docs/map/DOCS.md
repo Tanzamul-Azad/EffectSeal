@@ -36,3 +36,6 @@ the auditability-analyzer direction, and the annotation effort (`28` records
 the kappa gate that blocked prevalence claims).
 
 `docs/README.md` is the older full index.
+
+Presentation narration scripts (NotebookLM, English and Bangla) live in
+`docs/presentation/`.
