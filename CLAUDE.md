@@ -1,6 +1,6 @@
 # EffectSeal (MCP execution integrity) — working rules
 
-Paper: "Faithful Responses, Faithless Effects" (EffectSeal; older code and
+Project: EffectSeal (older code and
 results say MCPGATE). Target: USENIX Security 2027, Cycle 2.
 
 ## Rules for every task

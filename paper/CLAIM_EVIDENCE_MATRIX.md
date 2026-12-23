@@ -28,6 +28,8 @@ converted into a passing criterion.
 | C17 | Vendor Postmark test endpoint accepted 12 honest requests and 7/9 undefended diversions. | `network_postmark_live_20261009-170400.json` | QUALIFIED | Separately dated test-token replay; no delivered email; two stated scope/guard exclusions. |
 | C18 | Local and network model invariants hold, with mechanism-removal counterexamples. | TLA+/TLC and independent Python checkers | READY | Abstract models, not a proof of all Python/container/TLS behavior. |
 | C19 | v2 network bundles support offline inference, request replay, counts, intervals, hashes and source/image provenance. | `verify_current_evidence.py`, bundle snapshots | READY | Older aggregate-only data and registry measurements have narrower reproduction scope. |
+| C21 | With a different text per example argument, the same API servers refused 1,128/1,128 fixed and 984/984 adaptive requests; 180/180 honest calls passed. | `distinct_examples_comparison_20261223/` | QUALIFIED | Same servers as C5 and C7, so it explains the cause and is no evidence for unseen servers. |
+| C22 | Repaired local templates on nine new servers: 8/9 coverage, 96/96 honest calls passed, 96/96 landed attacks refused. | `batch4_templates.json` | QUALIFIED | No scored server writes Word files; two templates leave 433 and 804 bits of slack. |
 | C20 | All MCP effects are secure, template agreement proves honesty, or held-out templates are universally useful. | contradicted by recorded failures | RETIRED | Never claim. |
 
 Clean Linux reproduction is reported with its exact source commit in the dated

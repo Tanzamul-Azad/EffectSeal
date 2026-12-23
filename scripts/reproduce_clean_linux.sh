@@ -49,5 +49,6 @@ run current_evidence  python scripts/verify_current_evidence.py
 run file_baselines    python experiments/make_file_baselines.py
 run figures_paper     python scripts/make_strengthening_figures.py
 run figures_network   python scripts/make_network_figures.py
+run paper_plots       python scripts/make_paper_plots.py . "$OUT/paper-plots"
 echo "done; see $OUT/summary.txt"
 [ "$failures" -eq 0 ] || exit 1

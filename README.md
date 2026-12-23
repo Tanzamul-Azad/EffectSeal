@@ -60,7 +60,16 @@ sh scripts/reproduce_clean_linux.sh
 
 All reported numbers are regenerated from `artifact/paper-evidence-20261009.json`
 and the files it points to. `paper/CLAIM_EVIDENCE_MATRIX.md` maps each claim to
-its evidence and states its limits.
+its evidence and states its limits. Two later experiments have their own
+records:
+
+- API servers with a different text in every example argument:
+  `artifact/network-distinct-examples-plan-20261223.json`,
+  `artifact/results/distinct_examples_comparison_20261223/`
+- Nine new local servers, tested after the template learner was repaired:
+  `artifact/batch4-evaluation-plan.json`, `docs/48-heldout-batch4.md`
+
+`python scripts/make_paper_plots.py` redraws the result plots from these files.
 
 ## License
 
