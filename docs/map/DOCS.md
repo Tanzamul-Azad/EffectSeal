@@ -19,6 +19,7 @@ remain historical measurements; revised network numbers supersede them.
 | `docs/45-effect-templates.md` | A: pin-time templates, early development runs (numbers superseded by 46) |
 | `docs/46-confinement-adaptive-formal.md` | A run 4 (current dev numbers), C confinement, D adaptive attacks, E TLA+/TLC |
 | `docs/47-heldout-batch2.md` | G: held-out batch, where templates fail (12.5% false blocks) |
+| `docs/48-heldout-batch4.md` | repaired templates on 9 new local servers: 96/96 honest, 96/96 attacks |
 | `docs/48-llm-judge-and-agent.md` | F: LLM judges and call-level baseline; I: agents end to end (v1 and v2) |
 | `docs/33-security-argument.md` | what is proved versus measured |
 | `docs/04-threat-model.md` | threat model |

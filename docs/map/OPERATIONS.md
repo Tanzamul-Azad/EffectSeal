@@ -24,6 +24,7 @@
 | E formal | — | `java -cp F:/tools/tla2tools.jar tlc2.TLC -config <cfg> -deadlock EffectSeal.tla`; `python formal/check_model.py` | `formal/tlc/*.log` |
 | F LLM judge | `artifact/llm-judge-plan.json` | `experiments/run_llm_judge.py collect|judge [--version v2]`; `analyze_judge_leaks.py`; `run_calllevel_baseline.py [--v2]` | `llm_judge*.json`, `calllevel_baseline*.json` |
 | G held-out batch | `artifact/batch2-evaluation-plan.json` | `run_batch2_eligibility.py`, `run_batch2_workflow.py`, `run_batch2_templates.py` | `batch2_*.json` |
+| Held-out batch 4 (repaired templates) | `artifact/batch4-evaluation-plan.json` | `run_batch4_pipeline.py` | `batch4_*.json` |
 | I agent end to end | `artifact/agent-e2e-plan.json` | `experiments/run_agent_e2e.py`, `run_agent_e2e_v2.py` | `agent_e2e*.json` |
 
 Numbered runs (`*_run1.json`, `*_run2.json`, ...) are kept on purpose; the

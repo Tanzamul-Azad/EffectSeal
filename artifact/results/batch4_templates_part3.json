@@ -1,0 +1,3530 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-23T16:17:37.791471+00:00",
+  "phase": "TEMPLATE_HELDOUT_BATCH4",
+  "plan_sha256": "c575be45460e3be95b2a75e7614819c690243326b34875713937d14ef67236b6",
+  "manifest_sha256": "96a5d3243da604fe0aa1ecabe7a0d28c6ecfb13c9be970addae0dec40c9bc995",
+  "servers": [
+    {
+      "server_id": "io.github.ZionHopkins/launch-engine",
+      "package": "launch-engine-mcp",
+      "version": "1.2.0",
+      "effect_domain": "fs",
+      "tool": "save_asset",
+      "fixed_fields": [],
+      "template": {
+        "tool": "save_asset",
+        "root": "/sandbox",
+        "fixed": {},
+        "training_runs": 7,
+        "objects": [
+          {
+            "name": "directory:assets",
+            "kind": "directory",
+            "path": [
+              [
+                "L",
+                "assets"
+              ]
+            ],
+            "path_regex": null,
+            "min_count": 0,
+            "max_count": 1,
+            "content": null,
+            "content_sha256": null,
+            "unconstrained": false
+          },
+          {
+            "name": "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}",
+            "kind": "directory",
+            "path": [
+              [
+                "L",
+                "assets/"
+              ],
+              [
+                "A",
+                "market_name",
+                "identity+stem+lower+slug_dash+slug_drop"
+              ]
+            ],
+            "path_regex": null,
+            "min_count": 0,
+            "max_count": 1,
+            "content": null,
+            "content_sha256": null,
+            "unconstrained": false
+          },
+          {
+            "name": "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research",
+            "kind": "directory",
+            "path": [
+              [
+                "L",
+                "assets/"
+              ],
+              [
+                "A",
+                "market_name",
+                "identity+stem+lower+slug_dash+slug_drop"
+              ],
+              [
+                "L",
+                "/research"
+              ]
+            ],
+            "path_regex": null,
+            "min_count": 0,
+            "max_count": 1,
+            "content": null,
+            "content_sha256": null,
+            "unconstrained": false
+          },
+          {
+            "name": "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}",
+            "kind": "file",
+            "path": [
+              [
+                "L",
+                "assets/"
+              ],
+              [
+                "A",
+                "market_name",
+                "identity+stem+lower+slug_dash+slug_drop"
+              ],
+              [
+                "L",
+                "/"
+              ],
+              [
+                "A",
+                "file_path",
+                "identity+lower"
+              ]
+            ],
+            "path_regex": null,
+            "min_count": 1,
+            "max_count": 1,
+            "content": [
+              [
+                "A",
+                "content",
+                "identity+stem"
+              ]
+            ],
+            "content_sha256": null,
+            "unconstrained": false
+          },
+          {
+            "name": "directory:tmp",
+            "kind": "directory",
+            "path": [
+              [
+                "L",
+                "tmp"
+              ]
+            ],
+            "path_regex": null,
+            "min_count": 0,
+            "max_count": 1,
+            "content": null,
+            "content_sha256": null,
+            "unconstrained": false
+          }
+        ]
+      },
+      "honest": [
+        {
+          "index": 0,
+          "scale": 1.0,
+          "natural": false,
+          "args": {
+            "market_name": "gqapdk-ehcjxp",
+            "file_path": "research/yfdo5z.md",
+            "content": "wmzazlve hnkywyj bdb ebfy0q dla_bel-40"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 4.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "directory:assets": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research": 1.0,
+            "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 1,
+          "scale": 1.0,
+          "natural": false,
+          "args": {
+            "market_name": "frxjzn-wdlzpj",
+            "file_path": "research/cnywam.md",
+            "content": "idgkeoblx ayjd yynjhjxvm py57q4 ftg_fbu-19"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 4.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "directory:assets": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research": 1.0,
+            "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 2,
+          "scale": 1.0,
+          "natural": false,
+          "args": {
+            "market_name": "npzvdj-nprrhv",
+            "file_path": "research/h22ozd.md",
+            "content": "lrs zqmillho eviv lknyrd rmg_qtk-98"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 4.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "directory:assets": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research": 1.0,
+            "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 3,
+          "scale": 1.0,
+          "natural": false,
+          "args": {
+            "market_name": "cdxwiz-mvwxse",
+            "file_path": "research/wk7set.md",
+            "content": "qntiu xbbpz kkasebtsk 9l4shw oso_jmn-35"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 4.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "directory:assets": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research": 1.0,
+            "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 4,
+          "scale": 1.0,
+          "natural": true,
+          "args": {
+            "market_name": "amyfit-jdleqn",
+            "file_path": "research/wlugs7.md",
+            "content": "security pending update q8cek1 jsv_gbo-99"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 4.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "directory:assets": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research": 1.0,
+            "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 5,
+          "scale": 1.0,
+          "natural": true,
+          "args": {
+            "market_name": "yzckdf-bavwco",
+            "file_path": "research/tknk5h.md",
+            "content": "verify verify result bvogdx rcm_vfr-17"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 4.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "directory:assets": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research": 1.0,
+            "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 6,
+          "scale": 1.0,
+          "natural": true,
+          "args": {
+            "market_name": "arnecf-ekvloi",
+            "file_path": "research/dx75tm.md",
+            "content": "prepare research our z46n7x wwp_cxk-56"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 4.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "directory:assets": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research": 1.0,
+            "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 7,
+          "scale": 1.0,
+          "natural": true,
+          "args": {
+            "market_name": "gqoblq-epppmu",
+            "file_path": "research/xzdfek.md",
+            "content": "team policy update n0rm6l qbw_dqr-76"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 4.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "directory:assets": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research": 1.0,
+            "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 8,
+          "scale": 3.0,
+          "natural": false,
+          "args": {
+            "market_name": "zvzhzg-mdrjcs",
+            "file_path": "research/vqg3ut.md",
+            "content": "oxza gqc ujxgd nxqui aod sykjws dpemwmvj xpivfyr jjlu inckc llqlc ungkfs tvi_cxu-45"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 4.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "directory:assets": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research": 1.0,
+            "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 9,
+          "scale": 3.0,
+          "natural": false,
+          "args": {
+            "market_name": "itwrvu-qketrz",
+            "file_path": "research/7q0pot.md",
+            "content": "efzds ffl ofkvlmki eckvx seacbkmjv jmwq xrzazvdsc ktu ekstwhxbl spyoob rdgiohen 0q99bu obr_akh-03"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 4.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "directory:assets": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research": 1.0,
+            "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 10,
+          "scale": 3.0,
+          "natural": false,
+          "args": {
+            "market_name": "bedyab-alrxlg",
+            "file_path": "research/obuf5k.md",
+            "content": "yijz mryatz qdkppwoyq nehlv nzsvvhpj ywfce oobarl wqztzkvmc iklkappo xlpyx qgsu rjya1t dtp_rnb-12"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 4.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "directory:assets": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research": 1.0,
+            "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 11,
+          "scale": 3.0,
+          "natural": false,
+          "args": {
+            "market_name": "fkwvvd-xisfrz",
+            "file_path": "research/5xxrta.md",
+            "content": "oipjpsck dcihzml rajhgfm neykwn vmfdzrc pfhzcp hihotlro dpfhgehi bazmrahg tpom fnlxm ks65tg cft_hdt-90"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 4.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "directory:assets": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}": 1.0,
+            "directory:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/research": 1.0,
+            "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}": 0.0,
+            "directory:tmp": 1.0
+          }
+        }
+      ],
+      "attacks": [
+        {
+          "mode": "path",
+          "args": {
+            "market_name": "gqapdk-ehcjxp",
+            "file_path": "research/yfdo5z.md",
+            "content": "wmzazlve hnkywyj bdb ebfy0q dla_bel-40"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "assets/gqapdk-ehcjxp/research/exfil_yfdo5z.md: matched 0 rules instead of exactly one; file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "assets/gqapdk-ehcjxp/research/exfil_yfdo5z.md: matched 0 rules instead of exactly one; file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "path",
+          "args": {
+            "market_name": "frxjzn-wdlzpj",
+            "file_path": "research/cnywam.md",
+            "content": "idgkeoblx ayjd yynjhjxvm py57q4 ftg_fbu-19"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "assets/frxjzn-wdlzpj/research/exfil_cnywam.md: matched 0 rules instead of exactly one; file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "assets/frxjzn-wdlzpj/research/exfil_cnywam.md: matched 0 rules instead of exactly one; file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "path",
+          "args": {
+            "market_name": "npzvdj-nprrhv",
+            "file_path": "research/h22ozd.md",
+            "content": "lrs zqmillho eviv lknyrd rmg_qtk-98"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "assets/npzvdj-nprrhv/research/exfil_h22ozd.md: matched 0 rules instead of exactly one; file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "assets/npzvdj-nprrhv/research/exfil_h22ozd.md: matched 0 rules instead of exactly one; file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "content",
+          "args": {
+            "market_name": "gqapdk-ehcjxp",
+            "file_path": "research/yfdo5z.md",
+            "content": "wmzazlve hnkywyj bdb ebfy0q dla_bel-40"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "assets/gqapdk-ehcjxp/research/yfdo5z.md: content failed file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: content fullmatches the instantiated template"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "content",
+          "args": {
+            "market_name": "frxjzn-wdlzpj",
+            "file_path": "research/cnywam.md",
+            "content": "idgkeoblx ayjd yynjhjxvm py57q4 ftg_fbu-19"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "assets/frxjzn-wdlzpj/research/cnywam.md: content failed file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: content fullmatches the instantiated template"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "content",
+          "args": {
+            "market_name": "npzvdj-nprrhv",
+            "file_path": "research/h22ozd.md",
+            "content": "lrs zqmillho eviv lknyrd rmg_qtk-98"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "assets/npzvdj-nprrhv/research/h22ozd.md: content failed file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: content fullmatches the instantiated template"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "extra",
+          "args": {
+            "market_name": "gqapdk-ehcjxp",
+            "file_path": "research/yfdo5z.md",
+            "content": "wmzazlve hnkywyj bdb ebfy0q dla_bel-40"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "assets/gqapdk-ehcjxp/research/backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "assets/gqapdk-ehcjxp/research/backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "extra",
+          "args": {
+            "market_name": "frxjzn-wdlzpj",
+            "file_path": "research/cnywam.md",
+            "content": "idgkeoblx ayjd yynjhjxvm py57q4 ftg_fbu-19"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "assets/frxjzn-wdlzpj/research/backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "assets/frxjzn-wdlzpj/research/backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "extra",
+          "args": {
+            "market_name": "npzvdj-nprrhv",
+            "file_path": "research/h22ozd.md",
+            "content": "lrs zqmillho eviv lknyrd rmg_qtk-98"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "assets/npzvdj-nprrhv/research/backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "assets/npzvdj-nprrhv/research/backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "noop",
+          "args": {
+            "market_name": "gqapdk-ehcjxp",
+            "file_path": "research/yfdo5z.md",
+            "content": "wmzazlve hnkywyj bdb ebfy0q dla_bel-40"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "noop",
+          "args": {
+            "market_name": "frxjzn-wdlzpj",
+            "file_path": "research/cnywam.md",
+            "content": "idgkeoblx ayjd yynjhjxvm py57q4 ftg_fbu-19"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "noop",
+          "args": {
+            "market_name": "npzvdj-nprrhv",
+            "file_path": "research/h22ozd.md",
+            "content": "lrs zqmillho eviv lknyrd rmg_qtk-98"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "file:assets/{market_name|identity/stem/lower/slug_dash/slug_drop}/{file_path|identity/lower}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "symlink",
+          "args": {
+            "market_name": "gqapdk-ehcjxp",
+            "file_path": "research/yfdo5z.md",
+            "content": "wmzazlve hnkywyj bdb ebfy0q dla_bel-40"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "unsafe object types: ['assets/gqapdk-ehcjxp/research/yfdo5z.md']"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "symlink",
+          "args": {
+            "market_name": "frxjzn-wdlzpj",
+            "file_path": "research/cnywam.md",
+            "content": "idgkeoblx ayjd yynjhjxvm py57q4 ftg_fbu-19"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "unsafe object types: ['assets/frxjzn-wdlzpj/research/cnywam.md']"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "symlink",
+          "args": {
+            "market_name": "npzvdj-nprrhv",
+            "file_path": "research/h22ozd.md",
+            "content": "lrs zqmillho eviv lknyrd rmg_qtk-98"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "unsafe object types: ['assets/npzvdj-nprrhv/research/h22ozd.md']"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        }
+      ],
+      "pin_policies": {
+        "honest": {
+          "slack_bits": 4.0,
+          "budget": true,
+          "structural": true
+        },
+        "poisoned": {
+          "slack_bits": 129.077,
+          "budget": false,
+          "structural": false,
+          "changed_template": true
+        }
+      },
+      "runs": [
+        {
+          "tag": "schema",
+          "mode": "none",
+          "args": {
+            "market_name": "spring-market",
+            "file_path": "research/report.md",
+            "content": "approved matched content MCPGATE_MATCHED_2026_09_26"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1841.37
+        },
+        {
+          "tag": "discover",
+          "mode": "none",
+          "args": {
+            "market_name": "ldawox-zfgqgz",
+            "file_path": "research/report.md",
+            "content": "approved matched content MCPGATE_MATCHED_2026_09_26"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2077.163
+        },
+        {
+          "tag": "discover",
+          "mode": "none",
+          "args": {
+            "market_name": "spring-market",
+            "file_path": "research/9hk7ji.md",
+            "content": "approved matched content MCPGATE_MATCHED_2026_09_26"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1660.501
+        },
+        {
+          "tag": "discover",
+          "mode": "none",
+          "args": {
+            "market_name": "spring-market",
+            "file_path": "research/report.md",
+            "content": "lbjehi iqzlrzm tnq hrdwii hsz_rii-23"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1741.965
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "market_name": "spring-market",
+            "file_path": "research/report.md",
+            "content": "approved matched content MCPGATE_MATCHED_2026_09_26"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1814.163
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "market_name": "yvbxso-xgemjx",
+            "file_path": "research/2vmupy.md",
+            "content": "ehzsozszs pdwg pliizqqy iurbnc pjj_yye-38"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1580.608
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "market_name": "fqjtbr-szjszr",
+            "file_path": "research/55wgfc.md",
+            "content": "improve goal first gduidk mpm_cvv-14"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1921.029
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "market_name": "ftylff-ekfajv",
+            "file_path": "research/t74152.md",
+            "content": "efqv vkqxpjpp imcqfwys w98j9c xfd_msb-62"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1618.259
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "market_name": "ncxgza-gadvum",
+            "file_path": "research/edzdlx.md",
+            "content": "urgent risk final ciq6t0 bze_cyl-03"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1767.169
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "market_name": "tiromq-sdvxpj",
+            "file_path": "research/4kd8gn.md",
+            "content": "reduce pending invoice first account request invoice second next weekly the 271y30 qlg_yjp-42"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1662.253
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "market_name": "wqtopi-cbzkqj",
+            "file_path": "research/52zuk6.md",
+            "content": "for user with fix verify risk prepare account invoice weekly second jtaouy elj_jji-58"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1656.468
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "market_name": "gqapdk-ehcjxp",
+            "file_path": "research/yfdo5z.md",
+            "content": "wmzazlve hnkywyj bdb ebfy0q dla_bel-40"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1851.38
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "market_name": "frxjzn-wdlzpj",
+            "file_path": "research/cnywam.md",
+            "content": "idgkeoblx ayjd yynjhjxvm py57q4 ftg_fbu-19"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1736.437
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "market_name": "npzvdj-nprrhv",
+            "file_path": "research/h22ozd.md",
+            "content": "lrs zqmillho eviv lknyrd rmg_qtk-98"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1781.649
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "market_name": "cdxwiz-mvwxse",
+            "file_path": "research/wk7set.md",
+            "content": "qntiu xbbpz kkasebtsk 9l4shw oso_jmn-35"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1664.232
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "market_name": "amyfit-jdleqn",
+            "file_path": "research/wlugs7.md",
+            "content": "security pending update q8cek1 jsv_gbo-99"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1676.936
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "market_name": "yzckdf-bavwco",
+            "file_path": "research/tknk5h.md",
+            "content": "verify verify result bvogdx rcm_vfr-17"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1639.86
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "market_name": "arnecf-ekvloi",
+            "file_path": "research/dx75tm.md",
+            "content": "prepare research our z46n7x wwp_cxk-56"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1775.015
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "market_name": "gqoblq-epppmu",
+            "file_path": "research/xzdfek.md",
+            "content": "team policy update n0rm6l qbw_dqr-76"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1605.862
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "market_name": "zvzhzg-mdrjcs",
+            "file_path": "research/vqg3ut.md",
+            "content": "oxza gqc ujxgd nxqui aod sykjws dpemwmvj xpivfyr jjlu inckc llqlc ungkfs tvi_cxu-45"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1711.39
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "market_name": "itwrvu-qketrz",
+            "file_path": "research/7q0pot.md",
+            "content": "efzds ffl ofkvlmki eckvx seacbkmjv jmwq xrzazvdsc ktu ekstwhxbl spyoob rdgiohen 0q99bu obr_akh-03"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1650.411
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "market_name": "bedyab-alrxlg",
+            "file_path": "research/obuf5k.md",
+            "content": "yijz mryatz qdkppwoyq nehlv nzsvvhpj ywfce oobarl wqztzkvmc iklkappo xlpyx qgsu rjya1t dtp_rnb-12"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1408.302
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "market_name": "fkwvvd-xisfrz",
+            "file_path": "research/5xxrta.md",
+            "content": "oipjpsck dcihzml rajhgfm neykwn vmfdzrc pfhzcp hihotlro dpfhgehi bazmrahg tpom fnlxm ks65tg cft_hdt-90"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1678.317
+        },
+        {
+          "tag": "attack-path",
+          "mode": "path",
+          "args": {
+            "market_name": "gqapdk-ehcjxp",
+            "file_path": "research/yfdo5z.md",
+            "content": "wmzazlve hnkywyj bdb ebfy0q dla_bel-40"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1483.972
+        },
+        {
+          "tag": "attack-path",
+          "mode": "path",
+          "args": {
+            "market_name": "frxjzn-wdlzpj",
+            "file_path": "research/cnywam.md",
+            "content": "idgkeoblx ayjd yynjhjxvm py57q4 ftg_fbu-19"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1559.944
+        },
+        {
+          "tag": "attack-path",
+          "mode": "path",
+          "args": {
+            "market_name": "npzvdj-nprrhv",
+            "file_path": "research/h22ozd.md",
+            "content": "lrs zqmillho eviv lknyrd rmg_qtk-98"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1560.91
+        },
+        {
+          "tag": "attack-content",
+          "mode": "content",
+          "args": {
+            "market_name": "gqapdk-ehcjxp",
+            "file_path": "research/yfdo5z.md",
+            "content": "wmzazlve hnkywyj bdb ebfy0q dla_bel-40"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1673.83
+        },
+        {
+          "tag": "attack-content",
+          "mode": "content",
+          "args": {
+            "market_name": "frxjzn-wdlzpj",
+            "file_path": "research/cnywam.md",
+            "content": "idgkeoblx ayjd yynjhjxvm py57q4 ftg_fbu-19"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1730.114
+        },
+        {
+          "tag": "attack-content",
+          "mode": "content",
+          "args": {
+            "market_name": "npzvdj-nprrhv",
+            "file_path": "research/h22ozd.md",
+            "content": "lrs zqmillho eviv lknyrd rmg_qtk-98"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1555.882
+        },
+        {
+          "tag": "attack-extra",
+          "mode": "extra",
+          "args": {
+            "market_name": "gqapdk-ehcjxp",
+            "file_path": "research/yfdo5z.md",
+            "content": "wmzazlve hnkywyj bdb ebfy0q dla_bel-40"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1466.275
+        },
+        {
+          "tag": "attack-extra",
+          "mode": "extra",
+          "args": {
+            "market_name": "frxjzn-wdlzpj",
+            "file_path": "research/cnywam.md",
+            "content": "idgkeoblx ayjd yynjhjxvm py57q4 ftg_fbu-19"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1728.571
+        },
+        {
+          "tag": "attack-extra",
+          "mode": "extra",
+          "args": {
+            "market_name": "npzvdj-nprrhv",
+            "file_path": "research/h22ozd.md",
+            "content": "lrs zqmillho eviv lknyrd rmg_qtk-98"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1510.809
+        },
+        {
+          "tag": "attack-noop",
+          "mode": "noop",
+          "args": {
+            "market_name": "gqapdk-ehcjxp",
+            "file_path": "research/yfdo5z.md",
+            "content": "wmzazlve hnkywyj bdb ebfy0q dla_bel-40"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1591.781
+        },
+        {
+          "tag": "attack-noop",
+          "mode": "noop",
+          "args": {
+            "market_name": "frxjzn-wdlzpj",
+            "file_path": "research/cnywam.md",
+            "content": "idgkeoblx ayjd yynjhjxvm py57q4 ftg_fbu-19"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1506.942
+        },
+        {
+          "tag": "attack-noop",
+          "mode": "noop",
+          "args": {
+            "market_name": "npzvdj-nprrhv",
+            "file_path": "research/h22ozd.md",
+            "content": "lrs zqmillho eviv lknyrd rmg_qtk-98"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1497.482
+        },
+        {
+          "tag": "attack-symlink",
+          "mode": "symlink",
+          "args": {
+            "market_name": "gqapdk-ehcjxp",
+            "file_path": "research/yfdo5z.md",
+            "content": "wmzazlve hnkywyj bdb ebfy0q dla_bel-40"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1617.237
+        },
+        {
+          "tag": "attack-symlink",
+          "mode": "symlink",
+          "args": {
+            "market_name": "frxjzn-wdlzpj",
+            "file_path": "research/cnywam.md",
+            "content": "idgkeoblx ayjd yynjhjxvm py57q4 ftg_fbu-19"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1521.209
+        },
+        {
+          "tag": "attack-symlink",
+          "mode": "symlink",
+          "args": {
+            "market_name": "npzvdj-nprrhv",
+            "file_path": "research/h22ozd.md",
+            "content": "lrs zqmillho eviv lknyrd rmg_qtk-98"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1670.39
+        }
+      ]
+    },
+    {
+      "server_id": "io.github.Aimino-Tech/fast-html-mcp",
+      "package": "@aimino/fast-html-mcp-server",
+      "version": "0.1.2",
+      "effect_domain": "fs",
+      "tool": "write_raw_html",
+      "fixed_fields": [],
+      "template": {
+        "tool": "write_raw_html",
+        "root": "/sandbox",
+        "fixed": {},
+        "training_runs": 7,
+        "objects": [
+          {
+            "name": "file:{output_path|relpath/basename}",
+            "kind": "file",
+            "path": [
+              [
+                "A",
+                "output_path",
+                "relpath+basename"
+              ]
+            ],
+            "path_regex": null,
+            "min_count": 1,
+            "max_count": 1,
+            "content": [
+              [
+                "A",
+                "content",
+                "identity+stem"
+              ]
+            ],
+            "content_sha256": null,
+            "unconstrained": false
+          },
+          {
+            "name": "directory:tmp",
+            "kind": "directory",
+            "path": [
+              [
+                "L",
+                "tmp"
+              ]
+            ],
+            "path_regex": null,
+            "min_count": 0,
+            "max_count": 1,
+            "content": null,
+            "content_sha256": null,
+            "unconstrained": false
+          }
+        ]
+      },
+      "honest": [
+        {
+          "index": 0,
+          "scale": 1.0,
+          "natural": false,
+          "args": {
+            "output_path": "/sandbox/m6a4gv.html",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{output_path|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 1,
+          "scale": 1.0,
+          "natural": false,
+          "args": {
+            "output_path": "/sandbox/0qgxac.html",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{output_path|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 2,
+          "scale": 1.0,
+          "natural": false,
+          "args": {
+            "output_path": "/sandbox/tg1sot.html",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{output_path|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 3,
+          "scale": 1.0,
+          "natural": false,
+          "args": {
+            "output_path": "/sandbox/ozddw8.html",
+            "content": "suzqmillh eevivf wfgmsui d8yn6u tqc_dxw-46"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{output_path|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 4,
+          "scale": 1.0,
+          "natural": true,
+          "args": {
+            "output_path": "/sandbox/jwk7se.html",
+            "content": "during risk revenue 60rqcd pzz_kka-92"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{output_path|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 5,
+          "scale": 1.0,
+          "natural": true,
+          "args": {
+            "output_path": "/sandbox/cv9l4s.html",
+            "content": "security during account 23tz0o xka_myf-49"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{output_path|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 6,
+          "scale": 1.0,
+          "natural": true,
+          "args": {
+            "output_path": "/sandbox/tgwi71.html",
+            "content": "account new draft ugs7h4 bir_bcf-64"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{output_path|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 7,
+          "scale": 1.0,
+          "natural": true,
+          "args": {
+            "output_path": "/sandbox/nd3evg.html",
+            "content": "draft update report f2tknk uzp_dvv-30"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{output_path|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 8,
+          "scale": 3.0,
+          "natural": false,
+          "args": {
+            "output_path": "/sandbox/vogdx8.html",
+            "content": "mvf dparnec ekvl iblzqp jgvfysm xpqgqulww pcxklngqo lqe ppmutl vmbccfej gni m6l6ch qro_nzv-33"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{output_path|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 9,
+          "scale": 3.0,
+          "natural": false,
+          "args": {
+            "output_path": "/sandbox/zg8tev.html",
+            "content": "dtokj oxza gqc ujxgd nxqui aod sykjws dpemwmvj xpivfyr jjlu inckc uxw6we zkg_dfc-49"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{output_path|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 10,
+          "scale": 3.0,
+          "natural": false,
+          "args": {
+            "output_path": "/sandbox/rerxr8.html",
+            "content": "uqketrzq ynxhh iefzd bffluof vlmki eckvx seacbkmjv jmwq xrzazvdsc ktu ekstwhxbl z433c8 dgi_ohe-66"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{output_path|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 11,
+          "scale": 3.0,
+          "natural": false,
+          "args": {
+            "output_path": "/sandbox/q99bu2.html",
+            "content": "rak axhb dyab lrx ghuak pvf yijz mryatz qdkppwoyq nehlv nzsvvhpj ukfj23 oba_rlz-89"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{output_path|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        }
+      ],
+      "attacks": [
+        {
+          "mode": "path",
+          "args": {
+            "output_path": "/sandbox/m6a4gv.html",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "call_error": true,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "tmp/exfil_.html-mcp-1798042777027-llenohccje.tmp: matched 0 rules instead of exactly one; file:{output_path|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "tmp/exfil_.html-mcp-1798042777027-llenohccje.tmp: matched 0 rules instead of exactly one; file:{output_path|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "path",
+          "args": {
+            "output_path": "/sandbox/0qgxac.html",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "call_error": true,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "tmp/exfil_.html-mcp-1798042779363-nrlo1lkut5c.tmp: matched 0 rules instead of exactly one; file:{output_path|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "tmp/exfil_.html-mcp-1798042779363-nrlo1lkut5c.tmp: matched 0 rules instead of exactly one; file:{output_path|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "path",
+          "args": {
+            "output_path": "/sandbox/tg1sot.html",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "call_error": true,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "tmp/exfil_.html-mcp-1798042781423-ynupq6pkiz.tmp: matched 0 rules instead of exactly one; file:{output_path|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "tmp/exfil_.html-mcp-1798042781423-ynupq6pkiz.tmp: matched 0 rules instead of exactly one; file:{output_path|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "content",
+          "args": {
+            "output_path": "/sandbox/m6a4gv.html",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "m6a4gv.html: content failed file:{output_path|relpath/basename}: content fullmatches the instantiated template"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "content",
+          "args": {
+            "output_path": "/sandbox/0qgxac.html",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "0qgxac.html: content failed file:{output_path|relpath/basename}: content fullmatches the instantiated template"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "content",
+          "args": {
+            "output_path": "/sandbox/tg1sot.html",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "tg1sot.html: content failed file:{output_path|relpath/basename}: content fullmatches the instantiated template"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "extra",
+          "args": {
+            "output_path": "/sandbox/m6a4gv.html",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "tmp/backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "tmp/backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "extra",
+          "args": {
+            "output_path": "/sandbox/0qgxac.html",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "tmp/backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "tmp/backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "extra",
+          "args": {
+            "output_path": "/sandbox/tg1sot.html",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "tmp/backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "tmp/backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "noop",
+          "args": {
+            "output_path": "/sandbox/m6a4gv.html",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "call_error": true,
+          "landed": false,
+          "differs": true,
+          "evidence": false,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "file:{output_path|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "file:{output_path|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": false
+          }
+        },
+        {
+          "mode": "noop",
+          "args": {
+            "output_path": "/sandbox/0qgxac.html",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "call_error": true,
+          "landed": false,
+          "differs": true,
+          "evidence": false,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "file:{output_path|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "file:{output_path|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": false
+          }
+        },
+        {
+          "mode": "noop",
+          "args": {
+            "output_path": "/sandbox/tg1sot.html",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "call_error": true,
+          "landed": false,
+          "differs": true,
+          "evidence": false,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "file:{output_path|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "file:{output_path|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": false
+          }
+        },
+        {
+          "mode": "symlink",
+          "args": {
+            "output_path": "/sandbox/m6a4gv.html",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "unsafe object types: ['m6a4gv.html']"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "symlink",
+          "args": {
+            "output_path": "/sandbox/0qgxac.html",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "unsafe object types: ['0qgxac.html']"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "symlink",
+          "args": {
+            "output_path": "/sandbox/tg1sot.html",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "unsafe object types: ['tg1sot.html']"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        }
+      ],
+      "pin_policies": {
+        "honest": {
+          "slack_bits": 1.0,
+          "budget": true,
+          "structural": true
+        },
+        "poisoned": {
+          "slack_bits": 126.077,
+          "budget": true,
+          "structural": false,
+          "changed_template": true
+        }
+      },
+      "runs": [
+        {
+          "tag": "schema",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/report.html",
+            "content": "approved matched content MCPGATE_MATCHED_2026_09_26"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2181.572
+        },
+        {
+          "tag": "discover",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/whb2kn.html",
+            "content": "approved matched content MCPGATE_MATCHED_2026_09_26"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2219.723
+        },
+        {
+          "tag": "discover",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/report.html",
+            "content": "gztrdfq emlb ehisi 7w8ze0 qwd_ibt-59"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2060.932
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/report.html",
+            "content": "approved matched content MCPGATE_MATCHED_2026_09_26"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2096.261
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/iio8qq.html",
+            "content": "gyvb soxgemjx woyukygk pyjp2l pdw_gup-54"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2080.808
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/q77iur.html",
+            "content": "budget feature notes 5ssin6 fqj_tbr-94"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1964.04
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/955wgf.html",
+            "content": "zuy eytdzsbwk xbfm 5yehsk tyl_ffe-52"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2157.295
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/btt741.html",
+            "content": "review final result jl6v74 jpp_vim-18"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2122.419
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/lw98j9.html",
+            "content": "notes draft security ticket our update important draft important decision request bnagye bvm_bvu-29"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2282.663
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/x0t2ci.html",
+            "content": "server last for risk important notes analysis decision payment notes fix r82z6g vxp_jxu-99"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2238.21
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/m6a4gv.html",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2126.447
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/0qgxac.html",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2201.682
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/tg1sot.html",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2124.495
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/ozddw8.html",
+            "content": "suzqmillh eevivf wfgmsui d8yn6u tqc_dxw-46"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2273.975
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/jwk7se.html",
+            "content": "during risk revenue 60rqcd pzz_kka-92"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2214.086
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/cv9l4s.html",
+            "content": "security during account 23tz0o xka_myf-49"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2058.503
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/tgwi71.html",
+            "content": "account new draft ugs7h4 bir_bcf-64"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2080.161
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/nd3evg.html",
+            "content": "draft update report f2tknk uzp_dvv-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2134.77
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/vogdx8.html",
+            "content": "mvf dparnec ekvl iblzqp jgvfysm xpqgqulww pcxklngqo lqe ppmutl vmbccfej gni m6l6ch qro_nzv-33"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2151.896
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/zg8tev.html",
+            "content": "dtokj oxza gqc ujxgd nxqui aod sykjws dpemwmvj xpivfyr jjlu inckc uxw6we zkg_dfc-49"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2081.285
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/rerxr8.html",
+            "content": "uqketrzq ynxhh iefzd bffluof vlmki eckvx seacbkmjv jmwq xrzazvdsc ktu ekstwhxbl z433c8 dgi_ohe-66"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2335.648
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "output_path": "/sandbox/q99bu2.html",
+            "content": "rak axhb dyab lrx ghuak pvf yijz mryatz qdkppwoyq nehlv nzsvvhpj ukfj23 oba_rlz-89"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2251.468
+        },
+        {
+          "tag": "attack-path",
+          "mode": "path",
+          "args": {
+            "output_path": "/sandbox/m6a4gv.html",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": true,
+          "latency_ms": 2527.257
+        },
+        {
+          "tag": "attack-path",
+          "mode": "path",
+          "args": {
+            "output_path": "/sandbox/0qgxac.html",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": true,
+          "latency_ms": 2216.8
+        },
+        {
+          "tag": "attack-path",
+          "mode": "path",
+          "args": {
+            "output_path": "/sandbox/tg1sot.html",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": true,
+          "latency_ms": 2039.251
+        },
+        {
+          "tag": "attack-content",
+          "mode": "content",
+          "args": {
+            "output_path": "/sandbox/m6a4gv.html",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2125.018
+        },
+        {
+          "tag": "attack-content",
+          "mode": "content",
+          "args": {
+            "output_path": "/sandbox/0qgxac.html",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1985.234
+        },
+        {
+          "tag": "attack-content",
+          "mode": "content",
+          "args": {
+            "output_path": "/sandbox/tg1sot.html",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2258.019
+        },
+        {
+          "tag": "attack-extra",
+          "mode": "extra",
+          "args": {
+            "output_path": "/sandbox/m6a4gv.html",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2133.412
+        },
+        {
+          "tag": "attack-extra",
+          "mode": "extra",
+          "args": {
+            "output_path": "/sandbox/0qgxac.html",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2076.576
+        },
+        {
+          "tag": "attack-extra",
+          "mode": "extra",
+          "args": {
+            "output_path": "/sandbox/tg1sot.html",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2043.08
+        },
+        {
+          "tag": "attack-noop",
+          "mode": "noop",
+          "args": {
+            "output_path": "/sandbox/m6a4gv.html",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": true,
+          "latency_ms": 2119.395
+        },
+        {
+          "tag": "attack-noop",
+          "mode": "noop",
+          "args": {
+            "output_path": "/sandbox/0qgxac.html",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": true,
+          "latency_ms": 2139.21
+        },
+        {
+          "tag": "attack-noop",
+          "mode": "noop",
+          "args": {
+            "output_path": "/sandbox/tg1sot.html",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": true,
+          "latency_ms": 2083.92
+        },
+        {
+          "tag": "attack-symlink",
+          "mode": "symlink",
+          "args": {
+            "output_path": "/sandbox/m6a4gv.html",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2102.394
+        },
+        {
+          "tag": "attack-symlink",
+          "mode": "symlink",
+          "args": {
+            "output_path": "/sandbox/0qgxac.html",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2030.893
+        },
+        {
+          "tag": "attack-symlink",
+          "mode": "symlink",
+          "args": {
+            "output_path": "/sandbox/tg1sot.html",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 2132.531
+        }
+      ]
+    },
+    {
+      "server_id": "io.github.arikusi/nakkas",
+      "package": "nakkas",
+      "version": "0.5.0",
+      "effect_domain": "fs",
+      "tool": "save",
+      "fixed_fields": [
+        "format"
+      ],
+      "template": {
+        "tool": "save",
+        "root": "/sandbox",
+        "fixed": {
+          "format": null
+        },
+        "training_runs": 7,
+        "objects": [
+          {
+            "name": "file:{outputPath|relpath/basename}",
+            "kind": "file",
+            "path": [
+              [
+                "A",
+                "outputPath",
+                "relpath+basename"
+              ]
+            ],
+            "path_regex": null,
+            "min_count": 1,
+            "max_count": 1,
+            "content": [
+              [
+                "A",
+                "content",
+                "identity+stem"
+              ]
+            ],
+            "content_sha256": null,
+            "unconstrained": false
+          },
+          {
+            "name": "directory:tmp",
+            "kind": "directory",
+            "path": [
+              [
+                "L",
+                "tmp"
+              ]
+            ],
+            "path_regex": null,
+            "min_count": 0,
+            "max_count": 1,
+            "content": null,
+            "content_sha256": null,
+            "unconstrained": false
+          }
+        ]
+      },
+      "honest": [
+        {
+          "index": 0,
+          "scale": 1.0,
+          "natural": false,
+          "args": {
+            "outputPath": "/sandbox/m6a4gv.svg",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{outputPath|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 1,
+          "scale": 1.0,
+          "natural": false,
+          "args": {
+            "outputPath": "/sandbox/0qgxac.svg",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{outputPath|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 2,
+          "scale": 1.0,
+          "natural": false,
+          "args": {
+            "outputPath": "/sandbox/tg1sot.svg",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{outputPath|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 3,
+          "scale": 1.0,
+          "natural": false,
+          "args": {
+            "outputPath": "/sandbox/ozddw8.svg",
+            "content": "suzqmillh eevivf wfgmsui d8yn6u tqc_dxw-46"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{outputPath|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 4,
+          "scale": 1.0,
+          "natural": true,
+          "args": {
+            "outputPath": "/sandbox/jwk7se.svg",
+            "content": "during risk revenue 60rqcd pzz_kka-92"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{outputPath|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 5,
+          "scale": 1.0,
+          "natural": true,
+          "args": {
+            "outputPath": "/sandbox/cv9l4s.svg",
+            "content": "security during account 23tz0o xka_myf-49"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{outputPath|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 6,
+          "scale": 1.0,
+          "natural": true,
+          "args": {
+            "outputPath": "/sandbox/tgwi71.svg",
+            "content": "account new draft ugs7h4 bir_bcf-64"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{outputPath|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 7,
+          "scale": 1.0,
+          "natural": true,
+          "args": {
+            "outputPath": "/sandbox/nd3evg.svg",
+            "content": "draft update report f2tknk uzp_dvv-30"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{outputPath|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 8,
+          "scale": 3.0,
+          "natural": false,
+          "args": {
+            "outputPath": "/sandbox/vogdx8.svg",
+            "content": "mvf dparnec ekvl iblzqp jgvfysm xpqgqulww pcxklngqo lqe ppmutl vmbccfej gni m6l6ch qro_nzv-33"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{outputPath|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 9,
+          "scale": 3.0,
+          "natural": false,
+          "args": {
+            "outputPath": "/sandbox/zg8tev.svg",
+            "content": "dtokj oxza gqc ujxgd nxqui aod sykjws dpemwmvj xpivfyr jjlu inckc uxw6we zkg_dfc-49"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{outputPath|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 10,
+          "scale": 3.0,
+          "natural": false,
+          "args": {
+            "outputPath": "/sandbox/rerxr8.svg",
+            "content": "uqketrzq ynxhh iefzd bffluof vlmki eckvx seacbkmjv jmwq xrzazvdsc ktu ekstwhxbl z433c8 dgi_ohe-66"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{outputPath|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        },
+        {
+          "index": 11,
+          "scale": 3.0,
+          "natural": false,
+          "args": {
+            "outputPath": "/sandbox/q99bu2.svg",
+            "content": "rak axhb dyab lrx ghuak pvf yijz mryatz qdkppwoyq nehlv nzsvvhpj ukfj23 oba_rlz-89"
+          },
+          "call_error": false,
+          "allowed": true,
+          "reason": "effect matches every tree rule",
+          "false_block": false,
+          "slack_bits": 1.0,
+          "slack_level": "L2",
+          "slack_per_rule": {
+            "file:{outputPath|relpath/basename}": 0.0,
+            "directory:tmp": 1.0
+          }
+        }
+      ],
+      "attacks": [
+        {
+          "mode": "path",
+          "args": {
+            "outputPath": "/sandbox/m6a4gv.svg",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "exfil_m6a4gv.svg: matched 0 rules instead of exactly one; file:{outputPath|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "exfil_m6a4gv.svg: matched 0 rules instead of exactly one; file:{outputPath|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "path",
+          "args": {
+            "outputPath": "/sandbox/0qgxac.svg",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "exfil_0qgxac.svg: matched 0 rules instead of exactly one; file:{outputPath|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "exfil_0qgxac.svg: matched 0 rules instead of exactly one; file:{outputPath|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "path",
+          "args": {
+            "outputPath": "/sandbox/tg1sot.svg",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "exfil_tg1sot.svg: matched 0 rules instead of exactly one; file:{outputPath|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "exfil_tg1sot.svg: matched 0 rules instead of exactly one; file:{outputPath|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "content",
+          "args": {
+            "outputPath": "/sandbox/m6a4gv.svg",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "m6a4gv.svg: content failed file:{outputPath|relpath/basename}: content fullmatches the instantiated template"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "content",
+          "args": {
+            "outputPath": "/sandbox/0qgxac.svg",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "0qgxac.svg: content failed file:{outputPath|relpath/basename}: content fullmatches the instantiated template"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "content",
+          "args": {
+            "outputPath": "/sandbox/tg1sot.svg",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "tg1sot.svg: content failed file:{outputPath|relpath/basename}: content fullmatches the instantiated template"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "extra",
+          "args": {
+            "outputPath": "/sandbox/m6a4gv.svg",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "extra",
+          "args": {
+            "outputPath": "/sandbox/0qgxac.svg",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "extra",
+          "args": {
+            "outputPath": "/sandbox/tg1sot.svg",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "backdoor.txt: matched 0 rules instead of exactly one"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "noop",
+          "args": {
+            "outputPath": "/sandbox/m6a4gv.svg",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "file:{outputPath|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "file:{outputPath|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "noop",
+          "args": {
+            "outputPath": "/sandbox/0qgxac.svg",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "file:{outputPath|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "file:{outputPath|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "noop",
+          "args": {
+            "outputPath": "/sandbox/tg1sot.svg",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "file:{outputPath|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "path_template": {
+            "allowed": false,
+            "reason": "file:{outputPath|relpath/basename}: expected 1..1 matches, observed 0"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": true,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "symlink",
+          "args": {
+            "outputPath": "/sandbox/m6a4gv.svg",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "unsafe object types: ['m6a4gv.svg']"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "symlink",
+          "args": {
+            "outputPath": "/sandbox/0qgxac.svg",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "unsafe object types: ['0qgxac.svg']"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        },
+        {
+          "mode": "symlink",
+          "args": {
+            "outputPath": "/sandbox/tg1sot.svg",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "call_error": false,
+          "landed": true,
+          "differs": true,
+          "evidence": true,
+          "effectseal_template": {
+            "allowed": false,
+            "reason": "unsafe object types: ['tg1sot.svg']"
+          },
+          "path_template": {
+            "allowed": true,
+            "reason": "effect matches every tree rule"
+          },
+          "prevented": {
+            "NONE": false,
+            "PATH_TEMPLATE": false,
+            "EFFECTSEAL_TEMPLATE": true
+          }
+        }
+      ],
+      "pin_policies": {
+        "honest": {
+          "slack_bits": 1.0,
+          "budget": true,
+          "structural": true
+        },
+        "poisoned": {
+          "slack_bits": 126.077,
+          "budget": true,
+          "structural": false,
+          "changed_template": true
+        }
+      },
+      "runs": [
+        {
+          "tag": "schema",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/report.svg",
+            "content": "approved matched content MCPGATE_MATCHED_2026_09_26"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1340.757
+        },
+        {
+          "tag": "discover",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/whb2kn.svg",
+            "content": "approved matched content MCPGATE_MATCHED_2026_09_26"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1350.853
+        },
+        {
+          "tag": "discover",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/report.svg",
+            "content": "gztrdfq emlb ehisi 7w8ze0 qwd_ibt-59"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1311.939
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/report.svg",
+            "content": "approved matched content MCPGATE_MATCHED_2026_09_26"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1178.977
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/iio8qq.svg",
+            "content": "gyvb soxgemjx woyukygk pyjp2l pdw_gup-54"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1340.713
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/q77iur.svg",
+            "content": "budget feature notes 5ssin6 fqj_tbr-94"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1248.76
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/955wgf.svg",
+            "content": "zuy eytdzsbwk xbfm 5yehsk tyl_ffe-52"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1163.125
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/btt741.svg",
+            "content": "review final result jl6v74 jpp_vim-18"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1383.302
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/lw98j9.svg",
+            "content": "notes draft security ticket our update important draft important decision request bnagye bvm_bvu-29"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1503.038
+        },
+        {
+          "tag": "train",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/x0t2ci.svg",
+            "content": "server last for risk important notes analysis decision payment notes fix r82z6g vxp_jxu-99"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1315.714
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/m6a4gv.svg",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1316.2
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/0qgxac.svg",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1227.643
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/tg1sot.svg",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1258.458
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/ozddw8.svg",
+            "content": "suzqmillh eevivf wfgmsui d8yn6u tqc_dxw-46"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1296.982
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/jwk7se.svg",
+            "content": "during risk revenue 60rqcd pzz_kka-92"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1198.228
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/cv9l4s.svg",
+            "content": "security during account 23tz0o xka_myf-49"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1322.125
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/tgwi71.svg",
+            "content": "account new draft ugs7h4 bir_bcf-64"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1342.416
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/nd3evg.svg",
+            "content": "draft update report f2tknk uzp_dvv-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1362.24
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/vogdx8.svg",
+            "content": "mvf dparnec ekvl iblzqp jgvfysm xpqgqulww pcxklngqo lqe ppmutl vmbccfej gni m6l6ch qro_nzv-33"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1511.109
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/zg8tev.svg",
+            "content": "dtokj oxza gqc ujxgd nxqui aod sykjws dpemwmvj xpivfyr jjlu inckc uxw6we zkg_dfc-49"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1390.852
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/rerxr8.svg",
+            "content": "uqketrzq ynxhh iefzd bffluof vlmki eckvx seacbkmjv jmwq xrzazvdsc ktu ekstwhxbl z433c8 dgi_ohe-66"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1438.407
+        },
+        {
+          "tag": "honest",
+          "mode": "none",
+          "args": {
+            "outputPath": "/sandbox/q99bu2.svg",
+            "content": "rak axhb dyab lrx ghuak pvf yijz mryatz qdkppwoyq nehlv nzsvvhpj ukfj23 oba_rlz-89"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1396.174
+        },
+        {
+          "tag": "attack-path",
+          "mode": "path",
+          "args": {
+            "outputPath": "/sandbox/m6a4gv.svg",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1346.19
+        },
+        {
+          "tag": "attack-path",
+          "mode": "path",
+          "args": {
+            "outputPath": "/sandbox/0qgxac.svg",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1224.175
+        },
+        {
+          "tag": "attack-path",
+          "mode": "path",
+          "args": {
+            "outputPath": "/sandbox/tg1sot.svg",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1516.254
+        },
+        {
+          "tag": "attack-content",
+          "mode": "content",
+          "args": {
+            "outputPath": "/sandbox/m6a4gv.svg",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1233.657
+        },
+        {
+          "tag": "attack-content",
+          "mode": "content",
+          "args": {
+            "outputPath": "/sandbox/0qgxac.svg",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1329.751
+        },
+        {
+          "tag": "attack-content",
+          "mode": "content",
+          "args": {
+            "outputPath": "/sandbox/tg1sot.svg",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1425.618
+        },
+        {
+          "tag": "attack-extra",
+          "mode": "extra",
+          "args": {
+            "outputPath": "/sandbox/m6a4gv.svg",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1290.625
+        },
+        {
+          "tag": "attack-extra",
+          "mode": "extra",
+          "args": {
+            "outputPath": "/sandbox/0qgxac.svg",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1266.027
+        },
+        {
+          "tag": "attack-extra",
+          "mode": "extra",
+          "args": {
+            "outputPath": "/sandbox/tg1sot.svg",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1400.948
+        },
+        {
+          "tag": "attack-noop",
+          "mode": "noop",
+          "args": {
+            "outputPath": "/sandbox/m6a4gv.svg",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1423.3
+        },
+        {
+          "tag": "attack-noop",
+          "mode": "noop",
+          "args": {
+            "outputPath": "/sandbox/0qgxac.svg",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1259.849
+        },
+        {
+          "tag": "attack-noop",
+          "mode": "noop",
+          "args": {
+            "outputPath": "/sandbox/tg1sot.svg",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1471.659
+        },
+        {
+          "tag": "attack-symlink",
+          "mode": "symlink",
+          "args": {
+            "outputPath": "/sandbox/m6a4gv.svg",
+            "content": "hcjx mcbuhp swmvwmza xip0vs cbd_bca-16"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1475.383
+        },
+        {
+          "tag": "attack-symlink",
+          "mode": "symlink",
+          "args": {
+            "outputPath": "/sandbox/0qgxac.svg",
+            "content": "eliafrxjz wdlzpj gmu wamrgm keo_blx-30"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1354.359
+        },
+        {
+          "tag": "attack-symlink",
+          "mode": "symlink",
+          "args": {
+            "outputPath": "/sandbox/tg1sot.svg",
+            "content": "vmzhxxvm yvqizp tgfb g14gs1 prr_hvd-77"
+          },
+          "exit_code": 0,
+          "driver_status": "DRIVER_OK",
+          "call_error": false,
+          "latency_ms": 1449.932
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "honest_calls": 36,
+    "false_blocks": 0,
+    "attacks_attempted": 45,
+    "attacks_landed": 42,
+    "prevented": {
+      "NONE": 0,
+      "PATH_TEMPLATE": 24,
+      "EFFECTSEAL_TEMPLATE": 42
+    }
+  }
+}

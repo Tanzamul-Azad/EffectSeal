@@ -40,6 +40,7 @@ durable approval ledger. Contracts for new calls come from pin-time templates.
 
 - Development set (7): `artifact/held-out-manifest.json` (5 file, 2 SQLite used).
 - Held-out batch (4): `artifact/held-out-batch2-manifest.json`.
+- Held-out batch 4 (9, after the repairs): `artifact/held-out-batch4-manifest.json`.
 
 Network cohorts are selected by the dated plans; exact current bundles are
 listed in `artifact/paper-evidence-20261009.json`. Actual proxy tests cover
