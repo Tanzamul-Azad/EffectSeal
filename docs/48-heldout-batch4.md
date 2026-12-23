@@ -1,6 +1,6 @@
 # 48. Held-out batch 4: the repaired templates on new local servers
 
-Date: 2026-12-23. Plan: `artifact/batch4-evaluation-plan.json` (pushed before the scored run, commit 59e2cb9).
+Date: 2026-12-23. Plan: `artifact/batch4-evaluation-plan.json` (pushed before the scored run, commit d962731).
 Result: `artifact/results/batch4_templates.json` (merged from three parts that ran at the same time).
 
 ## Selection

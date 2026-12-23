@@ -91,3 +91,9 @@ For an already sanitized anonymous export, use
 `python scripts/make_overleaf_zip.py --source <local-export-folder> --output <new-zip-path>`.
 The source override only selects files; it does not anonymize them. Build and
 scan that source and PDF before using the archive for review.
+
+## Commit numbers
+
+On 2026-12-23 one unrelated PDF was removed from the history, so commits from 2026-09-25 on have new
+numbers. Dates, authors, and all other files are unchanged. The two `network_matched_20261223-*`
+bundles record the old number of their plan commit, `0ff3183`; it is now `3f64202`.
