@@ -1,0 +1,45 @@
+io.github.mysplitifi/splitifi-mcp | repeated: ['example value'] 
+   as run       (328.0, 12, {'fixed missed': 24, 'adaptive missed': 24}, 132, {('fixed', 'A2_change_value'): 12, ('fixed', 'A3_append_text'): 12, ('adaptive', '[0, ["role"], "replace"]'): 12, ('adaptive', '[0, ["role"], "append"]'): 12}) 
+   no 1st pin   (3.2, 12, {}, 132, {}) (pins 5 )
+io.github.TeleAI-UAGI/telemem | repeated: [] 
+   as run       (0.0, 12, {}, 156, {}) 
+   no 1st pin   (1.6, 12, {}, 156, {}) (pins 5 )
+io.github.codespar/mcp-circle | repeated: [] 
+   as run       (1.6, 12, {}, 108, {}) 
+   no 1st pin   (1.6, 12, {}, 108, {}) (pins 5 )
+io.github.cogdepot/cogdepot | repeated: [] 
+   as run       (482.6, 12, {}, 180, {}) 
+   no 1st pin   (542.6, 12, {}, 180, {}) (pins 5 )
+io.github.chemic/indiebob | repeated: [] 
+   as run       (2.6, 12, {}, 132, {}) 
+   no 1st pin   (3.2, 12, {}, 132, {}) (pins 5 )
+dev.clusteragent/cluster-mcp | repeated: [] 
+   as run       (1.6, 12, {}, 132, {}) 
+   no 1st pin   (1.6, 12, {}, 132, {}) (pins 5 )
+io.github.codespar/mcp-asaas | repeated: [] 
+   as run       (5.8, 12, {}, 156, {}) 
+   no 1st pin   (5.8, 12, {}, 156, {}) (pins 5 )
+com.boostedchat/travel | repeated: ['12345', 'Quarterly totals', 'alice@example.org'] 
+   as run       (690.9, 12, {'adaptive missed': 12}, 276, {('adaptive', '[0, ["passengers", 0, "given_name"], "append"]'): 12}) 
+   no 1st pin   (12.4, 12, {}, 276, {}) (pins 5 )
+io.opentweet/mcp | repeated: [] 
+   as run       (2.8, 12, {}, 60, {}) 
+   no 1st pin   (2.8, 12, {}, 60, {}) (pins 5 )
+com.dustforge/demipass | repeated: [] 
+   as run       (2.6, 12, {}, 132, {}) 
+   no 1st pin   (3.2, 12, {}, 132, {}) (pins 5 )
+io.bighub/mcp | repeated: [] 
+   as run       (0.0, 12, {}, 60, {}) 
+   no 1st pin   (0.0, 12, {}, 60, {}) (pins 5 )
+io.github.codespar/mcp-inter-bank | repeated: [] 
+   as run       (48.4, 12, {}, 228, {}) 
+   no 1st pin   (48.9, 12, {}, 228, {}) (pins 5 )
+io.github.codespar/mcp-conekta | repeated: ['Quarterly totals'] 
+   as run       (332.0, 12, {'adaptive missed': 12}, 204, {('adaptive', '[0, ["line_items", 0, "name"], "append"]'): 12}) 
+   no 1st pin   (7.8, 12, {}, 204, {}) (pins 5 )
+io.github.index365usa/index365 | repeated: [] 
+   as run       (1.6, 12, {}, 108, {}) 
+   no 1st pin   (1.6, 12, {}, 108, {}) (pins 5 )
+com.opedd/opedd-mcp | repeated: [] 
+   as run       (489.5, 12, {}, 48, {}) 
+   no 1st pin   (1239.6, 11, {}, 48, {}) (pins 5 )

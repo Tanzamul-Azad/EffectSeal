@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_BEFORE_RUN",
+  "created_local_date": "2026-12-23",
+  "purpose": "Test whether the request changes admitted on three of fifteen servers in the 2026-10-09 runs came from example calls that used the same text for two arguments.",
+  "known_before_this_run": "An offline refit of the saved 2026-10-09 records without the first pin run (the only one with repeated values) admits none of the changed requests. See artifact/results/repeated_examples_offline_20261223. This plan was written after seeing that result.",
+  "only_change": "A string argument that repeats another argument's value gets a different value of the same kind (experiments/make_distinct_example_selection.py). Three servers are affected: splitifi, travel, conekta. The other servers are rerun with unchanged inputs.",
+  "unchanged": ["evaluation code, matcher and broker", "server images and order", "tools", "five successful pin runs", "twelve honest calls per server", "seed 20261008", "fixed and per-field request changes"],
+  "selections": ["artifact/results/network_selection_distinct_20261223_first12", "artifact/results/network_selection_distinct_20261223_later5"],
+  "servers": "All seventeen earlier servers, including the two that produced no template. No server is dropped or replaced.",
+  "metrics": ["admitted fixed and per-field changes, per server and in total", "honest calls completed", "slack per template"],
+  "expected": "No admitted change on the three affected servers, all honest calls complete.",
+  "report_rule": "Report the outcome whatever it is, next to the 2026-10-09 result, which stays the primary result. These servers are not new to the system, so this run explains a cause and is not evidence on unseen servers.",
+  "status_of_labels": "The development/held_out labels written by the script do not apply to this rerun."
+}

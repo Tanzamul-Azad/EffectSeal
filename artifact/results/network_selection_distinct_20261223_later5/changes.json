@@ -1,0 +1,35 @@
+{
+  "source_run": "network_matched_20261009-223210",
+  "servers": [
+    {
+      "name": "io.bighub/mcp",
+      "changes": []
+    },
+    {
+      "name": "io.github.codespar/mcp-inter-bank",
+      "changes": []
+    },
+    {
+      "name": "io.github.codespar/mcp-conekta",
+      "changes": [
+        {
+          "path": [
+            "line_items",
+            0,
+            "name"
+          ],
+          "old": "Quarterly totals",
+          "new": "Annual review"
+        }
+      ]
+    },
+    {
+      "name": "io.github.index365usa/index365",
+      "changes": []
+    },
+    {
+      "name": "com.opedd/opedd-mcp",
+      "changes": []
+    }
+  ]
+}

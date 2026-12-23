@@ -1,0 +1,87 @@
+{
+  "source_run": "network_matched_20261009-220747",
+  "servers": [
+    {
+      "name": "io.github.mysplitifi/splitifi-mcp",
+      "changes": [
+        {
+          "path": [
+            "jurisdiction"
+          ],
+          "old": "example value",
+          "new": "second sample"
+        }
+      ]
+    },
+    {
+      "name": "io.github.TeleAI-UAGI/telemem",
+      "changes": []
+    },
+    {
+      "name": "io.github.codespar/mcp-circle",
+      "changes": []
+    },
+    {
+      "name": "io.github.cogdepot/cogdepot",
+      "changes": []
+    },
+    {
+      "name": "io.github.chemic/indiebob",
+      "changes": []
+    },
+    {
+      "name": "dev.clusteragent/cluster-mcp",
+      "changes": []
+    },
+    {
+      "name": "io.github.setluca/luca-mcp",
+      "changes": []
+    },
+    {
+      "name": "tools.engram/engram",
+      "changes": []
+    },
+    {
+      "name": "io.github.codespar/mcp-asaas",
+      "changes": []
+    },
+    {
+      "name": "com.boostedchat/travel",
+      "changes": [
+        {
+          "path": [
+            "passengers",
+            0,
+            "id"
+          ],
+          "old": "12345",
+          "new": "67890"
+        },
+        {
+          "path": [
+            "passengers",
+            0,
+            "family_name"
+          ],
+          "old": "Quarterly totals",
+          "new": "Annual review"
+        },
+        {
+          "path": [
+            "contact_email"
+          ],
+          "old": "alice@example.org",
+          "new": "billing@example.net"
+        }
+      ]
+    },
+    {
+      "name": "io.opentweet/mcp",
+      "changes": []
+    },
+    {
+      "name": "com.dustforge/demipass",
+      "changes": []
+    }
+  ]
+}
