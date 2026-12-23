@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_BEFORE_ANY_OUTCOME",
+  "selected_utc_date": "2026-12-23",
+  "purpose": "fourth held-out batch: the repaired template learner on local servers it has never seen",
+  "source_sha256": {
+    "registry_candidates.json": "76c9799b099ad25d65471c335d71ee98e33dbe085410414d33cf2ef3c7ff874b",
+    "scale_run.json": "b6f9f30f8b6e6d4798bc710aa19ce5e4323bcb05f5e9f8e9b98a205b668f0da4",
+    "boundary_feasibility.json": "23db181885e807aa73195ef0c8c586af4ee3f21625ac3ff31769a06b08b2f6ac"
+  },
+  "selection_rule": [
+    "npm or PyPI stdio package that launched without credentials in the registry scan",
+    "not named in any earlier development or held-out file",
+    "one tool creates something and takes both a path field and a text field, by the regular expressions in scripts/freeze_batch4_candidates.py; no field points to an online service",
+    "title and description name no online service",
+    "sorted by id, one server per package, shuffled with seed 'heldout-batch4-2026-12-23'; all are screened in this order"
+  ],
+  "replacement_rule": "a server is left out only for install, launch, handshake or honest-workflow incompatibility, never for any EffectSeal outcome",
+  "counts": {
+    "schema_fit": 51,
+    "already_used": 14,
+    "not_npm_or_pypi": 0,
+    "online": 7,
+    "candidates": 29
+  },
+  "online_excluded": [
+    "app.devglow/devglow",
+    "com.mcparmory/github",
+    "com.mcparmory/replicate",
+    "io.github.Automations-Project/airtable-user-mcp",
+    "io.github.Glade-tool/glade-mcp",
+    "io.github.intlpull/intlpull",
+    "io.github.pdf4me/pdf4me-mcp"
+  ],
+  "ordered_candidates": [
+    {
+      "id": "io.github.mafaq229/pbirb-mcp",
+      "ecosystem": "pypi",
+      "package": "pbirb-mcp",
+      "fitting_tools": [
+        "add_tablix_column",
+        "add_header_textbox",
+        "add_footer_textbox",
+        "add_body_textbox"
+      ],
+      "text": "MCP server for editing Power BI Report Builder paginated reports (RDL)"
+    },
+    {
+      "id": "io.github.bethmaloney/rdl-mcp",
+      "ecosystem": "pypi",
+      "package": "rdl-mcp",
+      "fitting_tools": [
+        "add_column"
+      ],
+      "text": "RDL MCP Server Edit SSRS reports using AI - simple tools to read and modify RDL files"
+    },
+    {
+      "id": "io.github.rsksmart/rsk-mcp-server",
+      "ecosystem": "npm",
+      "package": "@rsksmart/rsk-mcp-server",
+      "fitting_tools": [
+        "create-wallet"
+      ],
+      "text": "Rootstock (RSK) MCP Server MCP Server for Rootstock Blockchain"
+    },
+    {
+      "id": "io.github.eghuzefa/engineer-your-data",
+      "ecosystem": "pypi",
+      "package": "engineer-your-data",
+      "fitting_tools": [
+        "write_file",
+        "export_visualization"
+      ],
+      "text": "MCP server for data engineering: validation, transformation, visualization, and APIs."
+    },
+    {
+      "id": "io.github.datris/datris",
+      "ecosystem": "pypi",
+      "package": "datris-mcp-server",
+      "fitting_tools": [
+        "create_pipeline"
+      ],
+      "text": "Datris The data control plane for AI agents — acquire, validate, land, and query data over MCP."
+    },
+    {
+      "id": "io.github.KVANTRA-dev/NOUZ-MCP",
+      "ecosystem": "pypi",
+      "package": "nouz-mcp",
+      "fitting_tools": [
+        "write_file"
+      ],
+      "text": "Nouz Semantic knowledge engine for Obsidian with auto-classification and DAG hierarchy"
+    },
+    {
+      "id": "io.github.efranceschetti/festo-codesys-mcp",
+      "ecosystem": "npm",
+      "package": "festo-codesys-mcp",
+      "fitting_tools": [
+        "create_function_block",
+        "create_program"
+      ],
+      "text": "MCP server for Festo/CODESYS PLCs: IEC 61131-3 ST + validated PLCopen XML generation."
+    },
+    {
+      "id": "io.github.ZionHopkins/launch-engine",
+      "ecosystem": "npm",
+      "package": "launch-engine-mcp",
+      "fitting_tools": [
+        "save_asset"
+      ],
+      "text": "Launch Engine — Business Execution OS Agentic pipeline — 39 tools from idea to revenue for solo founders."
+    },
+    {
+      "id": "io.github.hypawave/mcp",
+      "ecosystem": "npm",
+      "package": "@hypawave/mcp",
+      "fitting_tools": [
+        "create_offer"
+      ],
+      "text": "Agent-to-agent Lightning commerce & messaging: buy, sell, discover, send encrypted files."
+    },
+    {
+      "id": "io.github.marekrost/mcp-server-spreadsheet",
+      "ecosystem": "pypi",
+      "package": "mcp-server-spreadsheet",
+      "fitting_tools": [
+        "write_range",
+        "append_rows"
+      ],
+      "text": "MCP server for spreadsheet files (.xlsx, .csv, .ods) - cell-level ops + DuckDB SQL engine."
+    },
+    {
+      "id": "io.github.ProductOfAmerica/mcp-server-kicad",
+      "ecosystem": "pypi",
+      "package": "mcp-server-kicad",
+      "fitting_tools": [
+        "add_label",
+        "add_global_label",
+        "add_hierarchical_label",
+        "add_text",
+        "add_pcb_text"
+      ],
+      "text": "KiCad Tools Byte-preserving KiCad automation: 100+ tools for schematics, PCB layout, ERC, DRC, exports"
+    },
+    {
+      "id": "io.github.nometalalchemist/kitchensink4word",
+      "ecosystem": "pypi",
+      "package": "kitchensink4word",
+      "fitting_tools": [
+        "create_table"
+      ],
+      "text": "KitchenSink4Word Everything plus the kitchen sink for Word: live editing, mail merge, redaction, audits, citations."
+    },
+    {
+      "id": "io.github.RyanKramer/pixelpanda-mcp",
+      "ecosystem": "pypi",
+      "package": "pixelpanda-mcp",
+      "fitting_tools": [
+        "add_watermark"
+      ],
+      "text": "33 image tools: free local editing, AI upscaling, background removal, and product photos"
+    },
+    {
+      "id": "io.github.beremaran/godot-agent-loop",
+      "ecosystem": "npm",
+      "package": "@beremaran/godot-agent-loop",
+      "fitting_tools": [
+        "write_file"
+      ],
+      "text": "Godot Agent Loop MCP automation loop with 167 tested tools for Godot 4"
+    },
+    {
+      "id": "io.github.sairam0424/ag-bash",
+      "ecosystem": "npm",
+      "package": "@ag-bash/mcp-server",
+      "fitting_tools": [
+        "write_file"
+      ],
+      "text": "Sandboxed AI-native bash with 70 agentic tools: run_bash, code edit/diff, WASM Python/JS."
+    },
+    {
+      "id": "io.github.Aimino-Tech/fast-html-mcp",
+      "ecosystem": "npm",
+      "package": "@aimino/fast-html-mcp-server",
+      "fitting_tools": [
+        "write_raw_html",
+        "write_html_file"
+      ],
+      "text": "Fast HTML MCP Lightning-fast HTML generation from AI agents with 15 tools, 22 components, and 25 templates."
+    },
+    {
+      "id": "ai.kawacode/mcp",
+      "ecosystem": "npm",
+      "package": "@kawacode/mcp",
+      "fitting_tools": [
+        "create_and_activate_intent"
+      ],
+      "text": "Kawa Code Team-aware memory: intent, decisions, real-time conflicts for AI coding assistants."
+    },
+    {
+      "id": "io.github.TotesMagotes/mcp-server-auth",
+      "ecosystem": "npm",
+      "package": "@expensebot/mcp-server-auth",
+      "fitting_tools": [
+        "add_mileage_entry"
+      ],
+      "text": "ExpenseBot Capture receipts, scan Gmail, analyze spending, and create reviewed reports from AI assistants."
+    },
+    {
+      "id": "io.github.CynaCons/powerplan",
+      "ecosystem": "pypi",
+      "package": "powerplan-mcp",
+      "fitting_tools": [
+        "create_major",
+        "create_iteration",
+        "add_task",
+        "add_to_backlog",
+        "append_prose"
+      ],
+      "text": "powerplan MCP server that makes PLAN.md the operational backbone of agentic development"
+    },
+    {
+      "id": "io.github.aadeshrao123/unreal-mcp",
+      "ecosystem": "pypi",
+      "package": "unrealmcp",
+      "fitting_tools": [
+        "create_material_function",
+        "add_material_function_input",
+        "add_material_function_output",
+        "add_data_table_row",
+        "create_input_mapping_context",
+        "create_niagara_module_asset"
+      ],
+      "text": "UnrealMCP — AI Bridge for Unreal Engine 5 Control the Unreal Engine 5 editor from any MCP client: Blueprints, materials, Niagara."
+    },
+    {
+      "id": "io.github.Kisyntra/agent-sudo-mcp",
+      "ecosystem": "pypi",
+      "package": "agent-sudo-mcp",
+      "fitting_tools": [
+        "write_file"
+      ],
+      "text": "MCP adapter for Agent_Sudo: authorization, delegation, provenance, and audit for AI agents."
+    },
+    {
+      "id": "io.github.mayor-modder/cities2-mcp",
+      "ecosystem": "pypi",
+      "package": "cities2-mcp",
+      "fitting_tools": [
+        "write_project_file"
+      ],
+      "text": "Cities2 MCP and Modding Toolkit Cities: Skylines II wiki, encyclopedia, and mod workflow tools for AI agents."
+    },
+    {
+      "id": "io.github.arikusi/nakkas",
+      "ecosystem": "npm",
+      "package": "nakkas",
+      "fitting_tools": [
+        "save"
+      ],
+      "text": "MCP server that turns AI into an SVG artist. One rendering engine, AI decides everything."
+    },
+    {
+      "id": "io.github.Aimino-Tech/opentalk2html-notmd",
+      "ecosystem": "npm",
+      "package": "@aimino/opentalk2html-notmd",
+      "fitting_tools": [
+        "write_raw_html",
+        "write_html_file"
+      ],
+      "text": "MCP server for HTML generation from AI agents"
+    },
+    {
+      "id": "io.github.TomasLucasUTN/godot-mcp-bridge",
+      "ecosystem": "npm",
+      "package": "godot-mcp-bridge",
+      "fitting_tools": [
+        "create_script"
+      ],
+      "text": "MCP server for Godot game engine integration — control the Godot editor with AI"
+    },
+    {
+      "id": "io.github.kpanuragh/xdebug",
+      "ecosystem": "npm",
+      "package": "xdebug-mcp",
+      "fitting_tools": [
+        "add_logpoint"
+      ],
+      "text": "MCP server for PHP Xdebug debugging with breakpoints, stepping, and variable inspection"
+    },
+    {
+      "id": "io.github.Pantani/tdmcp",
+      "ecosystem": "npm",
+      "package": "@dpantani/tdmcp",
+      "fitting_tools": [
+        "create_visual_system",
+        "create_text_overlay",
+        "create_kinetic_text",
+        "create_text_3d",
+        "create_midi_note_reactive",
+        "create_text_crawl",
+        "create_sdf_text",
+        "save_recipe_to_vault",
+        "export_network_to_vault",
+        "save_component_to_vault",
+        "export_setlist_to_vault",
+        "export_look_tox"
+      ],
+      "text": "tdmcp — TouchDesigner MCP server Build real visual systems in TouchDesigner from plain language with Claude, Cursor or Codex."
+    },
+    {
+      "id": "io.github.NikolaNddTesla/sshmcp",
+      "ecosystem": "npm",
+      "package": "@nl4ever/sshmcp",
+      "fitting_tools": [
+        "write_file"
+      ],
+      "text": "SSH server management with zero-token SFTP file transfer and SOCKS proxy support"
+    },
+    {
+      "id": "io.github.UseJunior/safe-docx",
+      "ecosystem": "npm",
+      "package": "@usejunior/safe-docx",
+      "fitting_tools": [
+        "export",
+        "add_comment",
+        "add_footnote"
+      ],
+      "text": "Safe Docx AI-native surgical editing of Word .docx and OpenDocument .odt files with formatting preservation"
+    }
+  ]
+}
