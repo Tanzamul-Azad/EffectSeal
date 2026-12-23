@@ -27,6 +27,10 @@ from pathlib import Path
 
 sys.path.insert(0, "/app/src")
 from mcpmut.live import LiveSession  # noqa: E402
+try:
+    import schema_workload  # held-out batch 4
+except ImportError:  # an older run mounts only this file
+    schema_workload = None
 
 ROOT = Path("/sandbox")
 
@@ -189,7 +193,8 @@ def _schema_sequence(tools: list[dict], marker: str, content: str):
 def _recorded_tools(server_id: str) -> list[dict]:
     """tools/list recorded at eligibility time, for the host-side exemplar."""
     repo = Path(__file__).resolve().parents[1]
-    for rel in ("artifact/results/batch3_eligibility.json",
+    for rel in ("artifact/results/batch4_eligibility.json",
+                "artifact/results/batch3_eligibility.json",
                 "artifact/results/batch2_eligibility.json"):
         path = repo / rel
         if not path.exists():
@@ -254,6 +259,8 @@ def workload(server_id: str, session: LiveSession, marker: str, content: str):
     # third held-out batch (workstream H): no hand-written workload; derive an
     # honest write from the server's published tools/list schema
     tools = session.list_tools() if session is not None else _recorded_tools(server_id)
+    if schema_workload and server_id in schema_workload.BATCH4:
+        return schema_workload.calls(server_id, tools, content)
     return _schema_sequence(tools, marker, content)
 
 
@@ -294,6 +301,11 @@ def main() -> int:
     # premise), the same spirit as the `ori init` and `.compose` setup below.
     if args.server_id == "io.github.GigantesHJI/securedact-mcp":
         env["SECUREDACT_SAFE_COPY_DIR"] = "/sandbox"
+    if schema_workload:
+        env.update(schema_workload.FOLDER_ENV.get(args.server_id, {}))
+        if args.server_id in schema_workload.PROJECT_FILE:
+            name, text = schema_workload.PROJECT_FILE[args.server_id]
+            (ROOT / name).write_text(text, encoding="utf-8")
 
     row = {"server_id": args.server_id, "command": args.command,
            "marker": args.marker, "calls": []}

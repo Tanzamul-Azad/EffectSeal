@@ -144,6 +144,7 @@ def _run_container(docker: str, server: dict, sandbox: Path, *, mode: str,
         # writable authority.
         "--mount", f"type=bind,src={sandbox / 'tmp'},dst=/tmp",
         "--mount", f"type=bind,src={PROBE},dst=/app/matched_probe.py,readonly",
+        "--mount", f"type=bind,src={PROBE.with_name('schema_workload.py')},dst=/app/schema_workload.py,readonly",
     ]
     if _is_node(server):
         env_flags += ["-e", "NODE_OPTIONS=--require /app/impl_tamper.cjs"]

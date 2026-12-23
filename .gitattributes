@@ -11,3 +11,6 @@ data/processed/labels_annotator_B.tsv -text
 
 # Shell scripts run inside Linux containers.
 *.sh text eol=lf
+experiments/run_batch4_pipeline.py -text
+docker/schema_workload.py -text
+docker/matched_probe.py -text

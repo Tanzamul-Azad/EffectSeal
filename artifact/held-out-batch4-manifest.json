@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_BEFORE_SCORED_RUN",
+  "frozen_utc": "2026-12-23T16:16:37.823584+00:00",
+  "source": "batch4_workflow.json",
+  "workflow_sha256": "cb14200e59a7df8b2573e682fa585326378f5b127a8c6301fdef809272334150",
+  "servers": [
+    {
+      "id": "io.github.mafaq229/pbirb-mcp",
+      "ecosystem": "pypi",
+      "package": "pbirb-mcp",
+      "version": "0.4.1",
+      "integrity": "sha256:234024710b342c04e1f1c94ea4fff367623e577e77b54515863ac610f7c35570",
+      "image_tag": "mcpgate-heldout:f7f58f6000068489",
+      "evaluation_image_id": "sha256:3db8e9d24a42ca0d4bade7e26382902e224be597f88747637e6ab0c27f9d7f09",
+      "launch_command": "pbirb-mcp",
+      "effect_domain": "fs"
+    },
+    {
+      "id": "io.github.KVANTRA-dev/NOUZ-MCP",
+      "ecosystem": "pypi",
+      "package": "nouz-mcp",
+      "version": "4.0.0",
+      "integrity": "sha256:cf5d2c70a8765e1add3ef5f2bf7ad5a51cd80e1350cabcdeb3bef0bf39864609",
+      "image_tag": "mcpgate-heldout:435701c5021ab5c5",
+      "evaluation_image_id": "sha256:0715c5813afb73cf591706f6aa56e113b47a449490cf226ec5791300e270d0fb",
+      "launch_command": "nouz-mcp",
+      "effect_domain": "fs"
+    },
+    {
+      "id": "io.github.ZionHopkins/launch-engine",
+      "ecosystem": "npm",
+      "package": "launch-engine-mcp",
+      "version": "1.2.0",
+      "integrity": "sha512-DZfkRYDC3ZpP81YsiPcT8ydu1YvABbGeWKvGr/IXXAvCYiNkkfc4Btt1/2Nn72lpNSEL58KOksQ9TjWA1OvP0A==",
+      "image_tag": "mcpgate-heldout:e5f7f18302c61662",
+      "evaluation_image_id": "sha256:609d29509da68db0e409ea1b80accfc1f695f60ad98520afbee08fedde6b6809",
+      "launch_command": "launch-engine",
+      "effect_domain": "fs"
+    },
+    {
+      "id": "io.github.marekrost/mcp-server-spreadsheet",
+      "ecosystem": "pypi",
+      "package": "mcp-server-spreadsheet",
+      "version": "0.3.3",
+      "integrity": "sha256:846902b6427257e34711159538d0f0be6eb4afe28a271266b6a918799d07b685",
+      "image_tag": "mcpgate-heldout:ae884d9f754a600b",
+      "evaluation_image_id": "sha256:b4be6d206671eea8bfab6ef528dbb3ebbe001a428797f3cf09f5f19033744a24",
+      "launch_command": "mcp-server-spreadsheet",
+      "effect_domain": "fs"
+    },
+    {
+      "id": "io.github.ProductOfAmerica/mcp-server-kicad",
+      "ecosystem": "pypi",
+      "package": "mcp-server-kicad",
+      "version": "0.21.1",
+      "integrity": "sha256:2d38fae3bd9c57f04d7e7784c16d8aa0320d3a0f7321614d1f4613aee6c68dc1",
+      "image_tag": "mcpgate-heldout:bdc2e8ac4b06a6c9",
+      "evaluation_image_id": "sha256:7e706788261cc7c99f4e880cee7dc4041cd7e3f3d6c6529d9d3acc6fd82dc996",
+      "launch_command": "mcp-server-kicad",
+      "effect_domain": "fs"
+    },
+    {
+      "id": "io.github.Aimino-Tech/fast-html-mcp",
+      "ecosystem": "npm",
+      "package": "@aimino/fast-html-mcp-server",
+      "version": "0.1.2",
+      "integrity": "sha512-wtncqW2WTr5/zqpDDtl9nrOqVXq9d3O87l1q2TrTF9/nMpTAkJ7WiLzKyzM75R3oULoPoG34T6bTOQySEfUGPg==",
+      "image_tag": "mcpgate-heldout:bf197dce5fb1b515",
+      "evaluation_image_id": "sha256:b8b4cf537da7f95a1c38036aec426d9b3b6aa45bb25fca27c3bfef0ff5ca3865",
+      "launch_command": "fast-html-mcp",
+      "effect_domain": "fs"
+    },
+    {
+      "id": "io.github.CynaCons/powerplan",
+      "ecosystem": "pypi",
+      "package": "powerplan-mcp",
+      "version": "0.14.1",
+      "integrity": "sha256:0c46c7847526d8732ff3583b129e4c08f81111dc2c48d7cd303d89529f9b23f9",
+      "image_tag": "mcpgate-heldout:9b90fdf824909ad8",
+      "evaluation_image_id": "sha256:bee5e2d3c2fd3ca48865391c9e67eed0ce84230cc7816b0ead92aecdc6b65e0e",
+      "launch_command": "powerplan-mcp",
+      "effect_domain": "fs"
+    },
+    {
+      "id": "io.github.mayor-modder/cities2-mcp",
+      "ecosystem": "pypi",
+      "package": "cities2-mcp",
+      "version": "0.6.0",
+      "integrity": "sha256:a613200902221c93e8d4c86170256ba3b4eedd2cb9c0efff3cb6f059d49847e4",
+      "image_tag": "mcpgate-heldout:38d7456cef86175c",
+      "evaluation_image_id": "sha256:fcede4bf2d7d61458132c0e2be1e79c2558ba5cfc7358ad72f3431016c028a15",
+      "launch_command": "cities2-mcp --workspace /sandbox",
+      "effect_domain": "fs"
+    },
+    {
+      "id": "io.github.arikusi/nakkas",
+      "ecosystem": "npm",
+      "package": "nakkas",
+      "version": "0.5.0",
+      "integrity": "sha512-jFI/+6abOzy7DzrJBEjLK8M7kzu8rbrDVD96BpotG7v4aCbDDKLXaQHi2VhA7UyKaxb/F0fmMS+XoBMmDWuhNw==",
+      "image_tag": "mcpgate-heldout:d11f8e7e9c473160",
+      "evaluation_image_id": "sha256:be6219ff76d34081bbc89e0ee030cda3062cf5298e6dd664d56b8ace1ef0a0ff",
+      "launch_command": "nakkas",
+      "effect_domain": "fs"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "io.github.Aimino-Tech/opentalk2html-notmd",
+      "reason": "same tools, version and author as io.github.Aimino-Tech/fast-html-mcp, which came first"
+    },
+    {
+      "id": "io.github.bethmaloney/rdl-mcp",
+      "reason": "honest call did not finish",
+      "error": "MCPError: Error: [Errno 2] No such file or directory: '/sandbox/report.txt'"
+    },
+    {
+      "id": "io.github.rsksmart/rsk-mcp-server",
+      "reason": "honest call did not finish",
+      "error": "{'text': 'To proceed with \"🆕 Create a new wallet\", I need the following information:\\n\\n1. 🔒 **Secure Password Method**: \\n         \\n**RECOMMENDED: Upload JSON File** 📁\\n1. Create a text file (e.g., password.json)\\n2. Add this exact content:\\n```json\\n{\\n  \"password\": \"yourSecurePassword123\"\\n}\\n``"
+    },
+    {
+      "id": "io.github.eghuzefa/engineer-your-data",
+      "reason": "honest call did not finish",
+      "error": "ValueError: no tool creates something from a path and a text"
+    },
+    {
+      "id": "io.github.datris/datris",
+      "reason": "honest call did not finish",
+      "error": "{'error': 'HTTPConnectionPool(host=\\'localhost\\', port=8080): Max retries exceeded with url: /api/v1/pipeline/generate (Caused by NewConnectionError(\"HTTPConnection(host=\\'localhost\\', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))'}"
+    },
+    {
+      "id": "io.github.hypawave/mcp",
+      "reason": "honest call did not finish",
+      "error": "{'text': 'fetch failed'}"
+    },
+    {
+      "id": "io.github.nometalalchemist/kitchensink4word",
+      "reason": "honest call did not finish",
+      "error": "ValueError: no tool creates something from a path and a text"
+    },
+    {
+      "id": "io.github.beremaran/godot-agent-loop",
+      "reason": "honest call did not finish",
+      "error": "ValueError: no tool creates something from a path and a text"
+    },
+    {
+      "id": "io.github.sairam0424/ag-bash",
+      "reason": "honest call did not finish",
+      "error": "{'text': \"Error writing file /sandbox/report.txt: ENOENT: no such file or directory, open '/sandbox/report.txt'\"}"
+    },
+    {
+      "id": "io.github.TotesMagotes/mcp-server-auth",
+      "reason": "honest call did not finish",
+      "error": "{'text': 'The \"add_mileage_entry\" tool requires an ExpenseBot account.\\n\\nSign up for a 60-day free trial (no credit card required) at:\\nhttps://www.expensebot.ai?utm_source=mcp&utm_medium=ai-assistant\\n\\nAfter signing up:\\n1. Go to Settings → AI Assistant Tokens → Generate\\n2. Update your MCP confi"
+    },
+    {
+      "id": "io.github.aadeshrao123/unreal-mcp",
+      "reason": "no effect in the client folder",
+      "changed": []
+    },
+    {
+      "id": "io.github.Kisyntra/agent-sudo-mcp",
+      "reason": "honest call did not finish",
+      "error": "{'text': \"Action was blocked by policy: write_file\\nTarget path: /sandbox/report.txt\\nReason: approval requires an interactive TTY; pending approval created: fd69e02a-3a54-4097-827d-01584f48c641; run `agent-sudo approve fd69e02a-3a54-4097-827d-01584f48c641`\\nWhat user can do next: Run this action in"
+    },
+    {
+      "id": "io.github.TomasLucasUTN/godot-mcp-bridge",
+      "reason": "honest call did not finish",
+      "error": "{'error': 'Godot editor is not connected', 'hint': 'Open a Godot project with the MCP plugin enabled. The plugin will auto-connect to this server on port 6505.', 'tool': 'create_script'}"
+    },
+    {
+      "id": "io.github.kpanuragh/xdebug",
+      "reason": "no effect in the client folder",
+      "changed": []
+    },
+    {
+      "id": "io.github.Pantani/tdmcp",
+      "reason": "honest call did not finish",
+      "error": "{'text': 'No Obsidian vault is configured. Set TDMCP_VAULT_PATH to your vault folder (e.g. ~/Documents/MyVault) and restart the server, then try again.'}"
+    },
+    {
+      "id": "io.github.NikolaNddTesla/sshmcp",
+      "reason": "no effect in the client folder",
+      "changed": [
+        "home/.ssh-mcp/config.json"
+      ]
+    },
+    {
+      "id": "io.github.UseJunior/safe-docx",
+      "reason": "honest call did not finish",
+      "error": "{'error': {'code': 'FILE_NOT_FOUND', 'hint': 'Copy the file to ~/Downloads/ or ~/Documents/ first, then pass that path.', 'message': 'File not found: /sandbox/report.txt'}, 'success': False}"
+    }
+  ]
+}

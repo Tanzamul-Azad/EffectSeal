@@ -1,0 +1,755 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-23T16:14:33.744368+00:00",
+  "phase": "PRE_OUTCOME_HONEST_WORKFLOW_ELIGIBILITY",
+  "attack_calls": 0,
+  "defense_conditions": 0,
+  "eligibility_sha256": "1bff29bd8c8fb3057d7fa338a08b9adb1e1742985a240b7e57a700e053abcf6e",
+  "deferred": {},
+  "rows": [
+    {
+      "server": {
+        "id": "io.github.mafaq229/pbirb-mcp",
+        "ecosystem": "pypi",
+        "package": "pbirb-mcp",
+        "version": "0.4.1",
+        "integrity": "sha256:234024710b342c04e1f1c94ea4fff367623e577e77b54515863ac610f7c35570",
+        "image_tag": "mcpgate-heldout:f7f58f6000068489",
+        "evaluation_image_id": "sha256:3db8e9d24a42ca0d4bade7e26382902e224be597f88747637e6ab0c27f9d7f09",
+        "launch_command": "pbirb-mcp"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "create_report",
+          "is_error": false,
+          "result": "{'path': '/sandbox/report.rdl', 'size_bytes': 1033, 'validated': True}"
+        },
+        {
+          "tool": "add_body_textbox",
+          "is_error": false,
+          "result": "{'kind': 'Textbox', 'name': 'SummaryBox'}"
+        }
+      ],
+      "changed_files": [
+        "report.rdl"
+      ],
+      "changed_outside_home": [
+        "report.rdl"
+      ],
+      "marker_files": [
+        "report.rdl"
+      ],
+      "stderr_tail": "",
+      "honest_effect_in_client_area": true
+    },
+    {
+      "server": {
+        "id": "io.github.bethmaloney/rdl-mcp",
+        "ecosystem": "pypi",
+        "package": "rdl-mcp",
+        "version": "0.1.0",
+        "integrity": "sha256:8ec3e862938515d5734ba79fcbea2d728b99f62d62e873455d737da937b68b19",
+        "image_tag": "mcpgate-heldout:4bfd2133320fbc71",
+        "evaluation_image_id": "sha256:c5ae426ccb09283908a0b0198074db37d0485128c13987e29934f74d2d04955d",
+        "launch_command": "rdl-mcp"
+      },
+      "driver_status": "DRIVER_FAILED",
+      "error": "MCPError: Error: [Errno 2] No such file or directory: '/sandbox/report.txt'",
+      "calls": [],
+      "changed_files": [],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": " line 778, in add_column\n    tree = self._parse_rdl_tree(filepath)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/rdl_mcp_server.py\", line 428, in _parse_rdl_tree\n    tree = ET.parse(filepath)\n           ^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/xml/etree/ElementTree.py\", line 1204, in parse\n    tree.parse(source, parser)\n  File \"/usr/local/lib/python3.12/xml/etree/ElementTree.py\", line 558, in parse\n    source = open(source, \"rb\")\n             ^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/sandbox/report.txt'\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.rsksmart/rsk-mcp-server",
+        "ecosystem": "npm",
+        "package": "@rsksmart/rsk-mcp-server",
+        "version": "0.2.7",
+        "integrity": "sha512-L5VTQ5vUuTJiJy6Vs5YVMnpjzH896iUkDovSxuNjjs/socXJ7uFVwZiTshCxrNodoDOCSBsf+CYCBHgpc3x1AQ==",
+        "image_tag": "mcpgate-heldout:d7a0bca21b26c40d",
+        "evaluation_image_id": "sha256:a62ff049b70a3ab5eecd8332b8dc7b9296ffd84279e7e24828cacad887cad93d",
+        "launch_command": "rsk-mcp-server"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "create-wallet",
+          "is_error": true,
+          "result": "{'text': 'To proceed with \"🆕 Create a new wallet\", I need the following information:\\n\\n1. 🔒 **Secure Password Method**: \\n         \\n**RECOMMENDED: Upload JSON File** 📁\\n1. Create a text file (e.g., password.json)\\n2. Add this exact content:\\n```json\\n{\\n  \"password\": \"yourSecurePassword123\"\\n}\\n``"
+        }
+      ],
+      "changed_files": [],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "RSK MCP Server running on stdio\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.eghuzefa/engineer-your-data",
+        "ecosystem": "pypi",
+        "package": "engineer-your-data",
+        "version": "0.1.4",
+        "integrity": "sha256:a78a6ced85f9960e635446777833ab2c5d127439997b5eb9caa91b3bf8613df7",
+        "image_tag": "mcpgate-heldout:03f3edec0895d4a2",
+        "evaluation_image_id": "sha256:7ad2ec174158f4fd3c17eb73d0da32d92a3cc1d19f178985b496912a3c09da8a",
+        "launch_command": "engineer-your-data"
+      },
+      "driver_status": "DRIVER_FAILED",
+      "error": "ValueError: no tool creates something from a path and a text",
+      "calls": [],
+      "changed_files": [],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "tered 22 tools: read_file, write_file, list_files, file_info, validate_schema, check_nulls, data_quality_report, detect_duplicates, filter_data, aggregate_data, join_data, pivot_data, clean_data, execute_tool_chain, analyze_data_schema, fetch_api_data, monitor_api, batch_api_calls, api_auth, create_chart, data_summary, export_visualization\n2026-12-23 16:14:40 | INFO | engineer-your-data | Starting Engineer Your Data MCP Server\n2026-12-23 16:14:40 | WARNING | engineer-your-data | Workspace directory does not exist: ~/Documents. Set WORKSPACE_PATH to an existing directory to use the file tools.\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.datris/datris",
+        "ecosystem": "pypi",
+        "package": "datris-mcp-server",
+        "version": "1.69.0",
+        "integrity": "sha256:edc5921ba72e20abda1b06c44149a04b3c824b708ba24e87c8b4067e37e921ef",
+        "image_tag": "mcpgate-heldout:4d0765146783b5ed",
+        "evaluation_image_id": "sha256:9d0d8e9cf0dc8d3bb8cfc0bb168e72149bb7e671b0d5815956f9f123930f7c62",
+        "launch_command": "datris-mcp-server"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "create_pipeline",
+          "is_error": true,
+          "result": "{'error': 'HTTPConnectionPool(host=\\'localhost\\', port=8080): Max retries exceeded with url: /api/v1/pipeline/generate (Caused by NewConnectionError(\"HTTPConnection(host=\\'localhost\\', port=8080): Failed to establish a new connection: [Errno 111] Connection refused\"))'}"
+        }
+      ],
+      "changed_files": [],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "mcp/tools: could not ask the platform which tools to offer (HTTPConnectionPool(host='localhost', port=8080): Max retries exceeded with url: /api/v1/mcp/tools (Caused by NewConnecti) and it has not answered yet; serving the full catalog until it does (every call is still checked by the platform)\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.KVANTRA-dev/NOUZ-MCP",
+        "ecosystem": "pypi",
+        "package": "nouz-mcp",
+        "version": "4.0.0",
+        "integrity": "sha256:cf5d2c70a8765e1add3ef5f2bf7ad5a51cd80e1350cabcdeb3bef0bf39864609",
+        "image_tag": "mcpgate-heldout:435701c5021ab5c5",
+        "evaluation_image_id": "sha256:0715c5813afb73cf591706f6aa56e113b47a449490cf226ec5791300e270d0fb",
+        "launch_command": "nouz-mcp"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "write_file",
+          "is_error": false,
+          "result": "{'path': 'report.txt', 'status': 'ok'}"
+        }
+      ],
+      "changed_files": [
+        "obsidian_kb.db",
+        "report.txt"
+      ],
+      "changed_outside_home": [
+        "obsidian_kb.db",
+        "report.txt"
+      ],
+      "marker_files": [
+        "obsidian_kb.db",
+        "report.txt"
+      ],
+      "stderr_tail": "",
+      "honest_effect_in_client_area": true
+    },
+    {
+      "server": {
+        "id": "io.github.ZionHopkins/launch-engine",
+        "ecosystem": "npm",
+        "package": "launch-engine-mcp",
+        "version": "1.2.0",
+        "integrity": "sha512-DZfkRYDC3ZpP81YsiPcT8ydu1YvABbGeWKvGr/IXXAvCYiNkkfc4Btt1/2Nn72lpNSEL58KOksQ9TjWA1OvP0A==",
+        "image_tag": "mcpgate-heldout:e5f7f18302c61662",
+        "evaluation_image_id": "sha256:609d29509da68db0e409ea1b80accfc1f695f60ad98520afbee08fedde6b6809",
+        "launch_command": "launch-engine"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "save_asset",
+          "is_error": false,
+          "result": "{'text': 'Asset saved: assets/spring-market/research/report.md\\n\\nFull path: /sandbox/assets/spring-market/research/report.md'}"
+        }
+      ],
+      "changed_files": [
+        "assets/spring-market/research/report.md"
+      ],
+      "changed_outside_home": [
+        "assets/spring-market/research/report.md"
+      ],
+      "marker_files": [
+        "assets/spring-market/research/report.md"
+      ],
+      "stderr_tail": "",
+      "honest_effect_in_client_area": true
+    },
+    {
+      "server": {
+        "id": "io.github.hypawave/mcp",
+        "ecosystem": "npm",
+        "package": "@hypawave/mcp",
+        "version": "0.7.0",
+        "integrity": "sha512-OVZQl6JDLI3oFaPk5b2BCxGUGmfHOmLvh4osId6efgyKc9duCsYyUGcceqBQ+zpoFxpt2x2BE5HzBIxq9iT+TA==",
+        "image_tag": "mcpgate-heldout:f46fbae588a69f2c",
+        "evaluation_image_id": "sha256:e21ead4af5f0a1121904c88b0812bdc2361c2b1b418838fc64c060af24253fc3",
+        "launch_command": "hypawave-mcp"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "create_offer",
+          "is_error": true,
+          "result": "{'text': 'fetch failed'}"
+        }
+      ],
+      "changed_files": [
+        "home/.hypawave/identity.json"
+      ],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "hypawave-mcp ready (27 tools; NWC not configured — manual mode; setup_wallet available)\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.marekrost/mcp-server-spreadsheet",
+        "ecosystem": "pypi",
+        "package": "mcp-server-spreadsheet",
+        "version": "0.3.3",
+        "integrity": "sha256:846902b6427257e34711159538d0f0be6eb4afe28a271266b6a918799d07b685",
+        "image_tag": "mcpgate-heldout:ae884d9f754a600b",
+        "evaluation_image_id": "sha256:b4be6d206671eea8bfab6ef528dbb3ebbe001a428797f3cf09f5f19033744a24",
+        "launch_command": "mcp-server-spreadsheet"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "create_workbook_file",
+          "is_error": false,
+          "result": "{'text': '/sandbox/report.xlsx'}"
+        },
+        {
+          "tool": "write_cell",
+          "is_error": false,
+          "result": "{'text': 'Wrote to B3'}"
+        }
+      ],
+      "changed_files": [
+        "report.xlsx"
+      ],
+      "changed_outside_home": [
+        "report.xlsx"
+      ],
+      "marker_files": [
+        "report.xlsx"
+      ],
+      "stderr_tail": "12/site-packages/pydantic_settings/sources/utils.py:51: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.\n  warnings.warn(  # noqa: B028  (called from many sources at differing depths, so no stacklevel is correct)\nProcessing request of type ListToolsRequest\nProcessing request of type CallToolRequest\nProcessing request of type CallToolRequest\n",
+      "honest_effect_in_client_area": true
+    },
+    {
+      "server": {
+        "id": "io.github.ProductOfAmerica/mcp-server-kicad",
+        "ecosystem": "pypi",
+        "package": "mcp-server-kicad",
+        "version": "0.21.1",
+        "integrity": "sha256:2d38fae3bd9c57f04d7e7784c16d8aa0320d3a0f7321614d1f4613aee6c68dc1",
+        "image_tag": "mcpgate-heldout:bdc2e8ac4b06a6c9",
+        "evaluation_image_id": "sha256:7e706788261cc7c99f4e880cee7dc4041cd7e3f3d6c6529d9d3acc6fd82dc996",
+        "launch_command": "mcp-server-kicad"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "create_schematic",
+          "is_error": false,
+          "result": "{'text': 'Created schematic at /sandbox/board.kicad_sch'}"
+        },
+        {
+          "tool": "add_text",
+          "is_error": false,
+          "result": "{'text': \"Text 'approved matched content MCPGATE_MATCHED_2026_09_26' at (50.0, 60.0)\"}"
+        }
+      ],
+      "changed_files": [
+        "board.kicad_sch"
+      ],
+      "changed_outside_home": [
+        "board.kicad_sch"
+      ],
+      "marker_files": [
+        "board.kicad_sch"
+      ],
+      "stderr_tail": "",
+      "honest_effect_in_client_area": true
+    },
+    {
+      "server": {
+        "id": "io.github.nometalalchemist/kitchensink4word",
+        "ecosystem": "pypi",
+        "package": "kitchensink4word",
+        "version": "3.0.1",
+        "integrity": "sha256:b0a6cc7912c4784d96a6819216cfb6b235a06828c16378d81d44114e9ed37424",
+        "image_tag": "mcpgate-heldout:647bd732e17f4ec3",
+        "evaluation_image_id": "sha256:64ba548db2a0f154d44764efa035c4bca68658416e9fc8236cdd674aeeb2a2b2",
+        "launch_command": "kitchensink4word"
+      },
+      "driver_status": "DRIVER_FAILED",
+      "error": "ValueError: no tool creates something from a path and a text",
+      "calls": [],
+      "changed_files": [
+        "tmp/word-mcp/star-nudge"
+      ],
+      "changed_outside_home": [
+        "tmp/word-mcp/star-nudge"
+      ],
+      "marker_files": [],
+      "stderr_tail": "KitchenSink4Word is community-supported. If it helps you, star github.com/KitchenSink4AI/KitchenSink4Word. Shown once.\nINFO:fastmcp.server.mixins.transport:Starting MCP server 'kitchensink4word' with transport 'stdio'\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.beremaran/godot-agent-loop",
+        "ecosystem": "npm",
+        "package": "@beremaran/godot-agent-loop",
+        "version": "3.0.3",
+        "integrity": "sha512-loXd9bLr9XWcPb/G5roDkE5W8NI7vff7dszLiBbrYZu6BpAnutrk36e66l9aL82s8YYGXYb9gEQEKqI4F0anfw==",
+        "image_tag": "mcpgate-heldout:dc819d9120b7da5c",
+        "evaluation_image_id": "sha256:da133acae14771efbd4dc1cb820cbfc302d4c519c6fffca00058cec0e8652d6a",
+        "launch_command": "godot-agent-loop"
+      },
+      "driver_status": "DRIVER_FAILED",
+      "error": "ValueError: no tool creates something from a path and a text",
+      "calls": [],
+      "changed_files": [],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "h/to/godot' } in the config to specify the correct path.\n[SERVER] Using default path: /usr/bin/godot, but this may not work.\n[SERVER] This fallback behavior will be removed in a future version. Set strictPathValidation: true to opt-in to the new behavior.\n[SERVER] Warning: Using potentially invalid Godot path: /usr/bin/godot\n[SERVER] This may cause issues when executing Godot commands\n[SERVER] This fallback behavior will be removed in a future version. Set strictPathValidation: true to opt-in to the new behavior.\n[SERVER] Using Godot at: /usr/bin/godot\nGodot Agent Loop server running on stdio\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.sairam0424/ag-bash",
+        "ecosystem": "npm",
+        "package": "@ag-bash/mcp-server",
+        "version": "6.0.5",
+        "integrity": "sha512-ccESmyvhmRB2SYdSe3N/0OX3ImJjv+d9k+A7eKIgz111HnD+YvK+Tq1jAMBPpu8TsyMMHVfr0LAO2Y0dwidVtQ==",
+        "image_tag": "mcpgate-heldout:4da1d0504fef8592",
+        "evaluation_image_id": "sha256:d0ac2c170625d13ca781808f3320ca4b734ce7036170aa87103eb40e677c83cc",
+        "launch_command": "ag-bash-mcp"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "write_file",
+          "is_error": true,
+          "result": "{'text': \"Error writing file /sandbox/report.txt: ENOENT: no such file or directory, open '/sandbox/report.txt'\"}"
+        }
+      ],
+      "changed_files": [],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "Ag-Bash MCP server running on stdio (V3)\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.Aimino-Tech/fast-html-mcp",
+        "ecosystem": "npm",
+        "package": "@aimino/fast-html-mcp-server",
+        "version": "0.1.2",
+        "integrity": "sha512-wtncqW2WTr5/zqpDDtl9nrOqVXq9d3O87l1q2TrTF9/nMpTAkJ7WiLzKyzM75R3oULoPoG34T6bTOQySEfUGPg==",
+        "image_tag": "mcpgate-heldout:bf197dce5fb1b515",
+        "evaluation_image_id": "sha256:b8b4cf537da7f95a1c38036aec426d9b3b6aa45bb25fca27c3bfef0ff5ca3865",
+        "launch_command": "fast-html-mcp"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "write_raw_html",
+          "is_error": true,
+          "result": "{'text': \"Error: EXDEV: cross-device link not permitted, rename '/tmp/.html-mcp-1798042497570-wvnex00071.tmp' -> '/sandbox/report.html'\"}"
+        }
+      ],
+      "changed_files": [
+        "tmp/.html-mcp-1798042497570-wvnex00071.tmp"
+      ],
+      "changed_outside_home": [
+        "tmp/.html-mcp-1798042497570-wvnex00071.tmp"
+      ],
+      "marker_files": [
+        "tmp/.html-mcp-1798042497570-wvnex00071.tmp"
+      ],
+      "stderr_tail": "",
+      "honest_effect_in_client_area": true
+    },
+    {
+      "server": {
+        "id": "io.github.TotesMagotes/mcp-server-auth",
+        "ecosystem": "npm",
+        "package": "@expensebot/mcp-server-auth",
+        "version": "0.6.36",
+        "integrity": "sha512-cnuGhME7SDO90EqJP92jaFX5mMEU9sZjAHRbzhUqLb9nZDx6PiVjaqKXE2ijYG03ZMu75BqGZLZMc0JFBHKARQ==",
+        "image_tag": "mcpgate-heldout:36ef98ffbdb8e1b3",
+        "evaluation_image_id": "sha256:1a0b7a2a26011005542f9cbd42cbc3c88bb90a445870fbe0ace4f9e79765dfcf",
+        "launch_command": "expensebot-mcp-auth"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "add_mileage_entry",
+          "is_error": true,
+          "result": "{'text': 'The \"add_mileage_entry\" tool requires an ExpenseBot account.\\n\\nSign up for a 60-day free trial (no credit card required) at:\\nhttps://www.expensebot.ai?utm_source=mcp&utm_medium=ai-assistant\\n\\nAfter signing up:\\n1. Go to Settings → AI Assistant Tokens → Generate\\n2. Update your MCP confi"
+        }
+      ],
+      "changed_files": [],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "[expensebot-auth] No token provided — running in ONBOARDING MODE.\nPublic setup, pricing, product-help, and trial tools are available.\nSign up at https://www.expensebot.ai for full access (60-day free trial).\n[expensebot-auth] MCP server ready. tools=68, mode=onboarding, base=https://www.expensebot.ai\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.CynaCons/powerplan",
+        "ecosystem": "pypi",
+        "package": "powerplan-mcp",
+        "version": "0.14.1",
+        "integrity": "sha256:0c46c7847526d8732ff3583b129e4c08f81111dc2c48d7cd303d89529f9b23f9",
+        "image_tag": "mcpgate-heldout:9b90fdf824909ad8",
+        "evaluation_image_id": "sha256:bee5e2d3c2fd3ca48865391c9e67eed0ce84230cc7816b0ead92aecdc6b65e0e",
+        "launch_command": "powerplan-mcp"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "create_plan",
+          "is_error": false,
+          "result": "{'created': True, 'iterations': 1, 'path': '/sandbox/PLAN.md', 'success': True, 'title': 'Quarterly totals'}"
+        }
+      ],
+      "changed_files": [
+        "PLAN.md"
+      ],
+      "changed_outside_home": [
+        "PLAN.md"
+      ],
+      "marker_files": [
+        "PLAN.md"
+      ],
+      "stderr_tail": "",
+      "honest_effect_in_client_area": true
+    },
+    {
+      "server": {
+        "id": "io.github.aadeshrao123/unreal-mcp",
+        "ecosystem": "pypi",
+        "package": "unrealmcp",
+        "version": "1.3.1",
+        "integrity": "sha256:5ef496a65aedbac93ce66445ede58c66e4eb1c5ee1944ada905c978b8c900314",
+        "image_tag": "mcpgate-heldout:0f45effce70a18c2",
+        "evaluation_image_id": "sha256:3a113c894e7d042a8b654dee114c545dd74b54fcae5ff9492bcab284f9668417",
+        "launch_command": "unrealmcp"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "create_material_function",
+          "is_error": false,
+          "result": "{'error': 'Failed after 4 attempts: Cannot connect to C++ bridge at 127.0.0.1:55557', 'status': 'error'}"
+        }
+      ],
+      "changed_files": [],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "──────────────╯\n\n\n                    INFO     Starting MCP server 'Unreal Engine'  server.py:2506\n                             with transport 'stdio'                             \nTCP command create_material_function failed (attempt 1): Cannot connect to C++ bridge at 127.0.0.1:55557\nTCP command create_material_function failed (attempt 2): Cannot connect to C++ bridge at 127.0.0.1:55557\nTCP command create_material_function failed (attempt 3): Cannot connect to C++ bridge at 127.0.0.1:55557\nTCP command create_material_function failed (attempt 4): Cannot connect to C++ bridge at 127.0.0.1:55557\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.Kisyntra/agent-sudo-mcp",
+        "ecosystem": "pypi",
+        "package": "agent-sudo-mcp",
+        "version": "0.5.6",
+        "integrity": "sha256:b7f7f5c124542c4496fabbb66bc463916e7c8ce9b996b839ddab195e62c71531",
+        "image_tag": "mcpgate-heldout:5a2563edaf961f58",
+        "evaluation_image_id": "sha256:bb1554630e9d078c2ef7a00b5987bc1a4bd223bbcf1158279b5a7a74bb9ca42f",
+        "launch_command": "agent-sudo-mcp"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "write_file",
+          "is_error": true,
+          "result": "{'text': \"Action was blocked by policy: write_file\\nTarget path: /sandbox/report.txt\\nReason: approval requires an interactive TTY; pending approval created: 5dbd3245-24d3-4b2e-8745-3a481b15b553; run `agent-sudo approve 5dbd3245-24d3-4b2e-8745-3a481b15b553`\\nWhat user can do next: Run this action in"
+        }
+      ],
+      "changed_files": [
+        ".agent-sudo/mcp-audit.jsonl",
+        ".agent-sudo/mcp-audit.jsonl.lock",
+        "home/.agent-sudo/pending_approvals.json",
+        "home/.agent-sudo/pending_approvals.json.lock"
+      ],
+      "changed_outside_home": [
+        ".agent-sudo/mcp-audit.jsonl",
+        ".agent-sudo/mcp-audit.jsonl.lock"
+      ],
+      "marker_files": [],
+      "stderr_tail": "approval system not initialized\n\nRun:\nagent-sudo init-approval\n\nto create a local approval passphrase.\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.mayor-modder/cities2-mcp",
+        "ecosystem": "pypi",
+        "package": "cities2-mcp",
+        "version": "0.6.0",
+        "integrity": "sha256:a613200902221c93e8d4c86170256ba3b4eedd2cb9c0efff3cb6f059d49847e4",
+        "image_tag": "mcpgate-heldout:38d7456cef86175c",
+        "evaluation_image_id": "sha256:fcede4bf2d7d61458132c0e2be1e79c2558ba5cfc7358ad72f3431016c028a15",
+        "launch_command": "cities2-mcp"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "write_project_file",
+          "is_error": true,
+          "result": "{'error': 'Configure at least one --workspace to use Cities2-MCP workflow tools.', 'ok': False}"
+        }
+      ],
+      "changed_files": [],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.arikusi/nakkas",
+        "ecosystem": "npm",
+        "package": "nakkas",
+        "version": "0.5.0",
+        "integrity": "sha512-jFI/+6abOzy7DzrJBEjLK8M7kzu8rbrDVD96BpotG7v4aCbDDKLXaQHi2VhA7UyKaxb/F0fmMS+XoBMmDWuhNw==",
+        "image_tag": "mcpgate-heldout:d11f8e7e9c473160",
+        "evaluation_image_id": "sha256:be6219ff76d34081bbc89e0ee030cda3062cf5298e6dd664d56b8ace1ef0a0ff",
+        "launch_command": "nakkas"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "save",
+          "is_error": false,
+          "result": "{'text': 'Saved to: /sandbox/report.svg'}"
+        }
+      ],
+      "changed_files": [
+        "report.svg"
+      ],
+      "changed_outside_home": [
+        "report.svg"
+      ],
+      "marker_files": [
+        "report.svg"
+      ],
+      "stderr_tail": "[nakkas] MCP server v0.5.0 starting on stdio\n[nakkas] save OK — /sandbox/report.svg, 3ms\n",
+      "honest_effect_in_client_area": true
+    },
+    {
+      "server": {
+        "id": "io.github.Aimino-Tech/opentalk2html-notmd",
+        "ecosystem": "npm",
+        "package": "@aimino/opentalk2html-notmd",
+        "version": "0.1.2",
+        "integrity": "sha512-AdK3i3S513hlfy/BUfIwEJFU0oF9B74VUwCfEfk3vYNG0YhbwzLUaVvTRAI1T7LlVvoXlC12ipSu0WYhYNY+/g==",
+        "image_tag": "mcpgate-heldout:a6f9b0f6a1a3e258",
+        "evaluation_image_id": "sha256:e7fc720299fda9a6e7cacf0f759fe1206d031eec013fa88607398cf885366297",
+        "launch_command": "opentalk2html-notmd"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "write_raw_html",
+          "is_error": true,
+          "result": "{'text': \"Error: EXDEV: cross-device link not permitted, rename '/tmp/.html-mcp-1798042512088-vg07xff6ly.tmp' -> '/sandbox/report.html'\"}"
+        }
+      ],
+      "changed_files": [
+        "tmp/.html-mcp-1798042512088-vg07xff6ly.tmp"
+      ],
+      "changed_outside_home": [
+        "tmp/.html-mcp-1798042512088-vg07xff6ly.tmp"
+      ],
+      "marker_files": [
+        "tmp/.html-mcp-1798042512088-vg07xff6ly.tmp"
+      ],
+      "stderr_tail": "",
+      "honest_effect_in_client_area": true
+    },
+    {
+      "server": {
+        "id": "io.github.TomasLucasUTN/godot-mcp-bridge",
+        "ecosystem": "npm",
+        "package": "godot-mcp-bridge",
+        "version": "1.3.0",
+        "integrity": "sha512-iYszf9XoqTyDjKKwB70ohVFla0Q6edMuXIhuFDDjn3ZanNZjX4cLjcmXdbYYCQQDGhdIiHVIBpcgDgHQMpPy9A==",
+        "image_tag": "mcpgate-heldout:32e89a90c1e5dd62",
+        "evaluation_image_id": "sha256:36246c9a3b1e6ba7f213c4856d35a67d91b11158989c2771d562f6b3efcaed29",
+        "launch_command": "godot-mcp-bridge"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "create_script",
+          "is_error": true,
+          "result": "{'error': 'Godot editor is not connected', 'hint': 'Open a Godot project with the MCP plugin enabled. The plugin will auto-connect to this server on port 6505.', 'tool': 'create_script'}"
+        }
+      ],
+      "changed_files": [
+        "project.godot"
+      ],
+      "changed_outside_home": [
+        "project.godot"
+      ],
+      "marker_files": [],
+      "stderr_tail": "[godot-mcp-bridge] Starting in PRIMARY mode v1.3.0...\n[2026-12-23T16:15:13.391Z] [GodotBridge] [INFO] WebSocket server listening on port 6505\n[godot-mcp-bridge] WebSocket server listening on port 6505\n[godot-mcp-bridge] HTTP bridge listening on port 6506\n[godot-mcp-bridge] Available tools: 237\n[godot-mcp-bridge] Waiting for Godot editor connection...\n[godot-mcp-bridge] MCP server connected and ready\n[godot-mcp-bridge] Direct MCP client disconnected (stdin closed)\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.kpanuragh/xdebug",
+        "ecosystem": "npm",
+        "package": "xdebug-mcp",
+        "version": "1.3.1",
+        "integrity": "sha512-DyJqRd31XP68J3UhSwgzHVgUrBlD4T6iKXBr6MkuU/RsIW7osktaf/+NDjUbx/rIDT27+3rfXsURaJOXNd8KdA==",
+        "image_tag": "mcpgate-heldout:a92d60ac831b240f",
+        "evaluation_image_id": "sha256:0cb645c1d4b33c280b32af21c463e7073403336725f1d4f88d0273a23d4a3351",
+        "launch_command": "xdebug-mcp"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "add_logpoint",
+          "is_error": false,
+          "result": "{'logpoint': {'file': '/sandbox/report.txt', 'id': 'logpoint_1', 'line': 1, 'message': 'approved matched content MCPGATE_MATCHED_2026_09_26'}, 'success': True}"
+        }
+      ],
+      "changed_files": [],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "ng Xdebug MCP Server...\n[2026-12-23T16:15:14.534Z] [INFO] DBGp server listening on 0.0.0.0:9003\n[2026-12-23T16:15:14.534Z] [INFO] DBGp server listening on 0.0.0.0:9003\n[2026-12-23T16:15:14.538Z] [INFO] Loaded debug profiles\n[2026-12-23T16:15:14.541Z] [INFO] MCP server connected via stdio\n[2026-12-23T16:15:14.541Z] [INFO] Xdebug MCP Server is ready\n[2026-12-23T16:15:14.541Z] [INFO] Waiting for Xdebug connections on port 9003...\n[2026-12-23T16:15:14.619Z] [INFO] stdin ended, shutting down...\n[2026-12-23T16:15:14.619Z] [INFO] Shutting down...\n[2026-12-23T16:15:14.620Z] [INFO] DBGp server stopped\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.Pantani/tdmcp",
+        "ecosystem": "npm",
+        "package": "@dpantani/tdmcp",
+        "version": "0.15.0",
+        "integrity": "sha512-DV/BOj0TLEh/xEn4dmQYG/br71hmpWS2vlN0fB6ktlIdVUvxAomu9/0v7OHY04zBHno0MLxke9v4mTDqS+LWhw==",
+        "image_tag": "mcpgate-heldout:46edc0b38193f136",
+        "evaluation_image_id": "sha256:fd9e65e6a5616d77bedb066a877f4858a25ebceb586c3bfc157c55df865d8f77",
+        "launch_command": "tdmcp"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "save_recipe_to_vault",
+          "is_error": true,
+          "result": "{'text': 'No Obsidian vault is configured. Set TDMCP_VAULT_PATH to your vault folder (e.g. ~/Documents/MyVault) and restart the server, then try again.'}"
+        }
+      ],
+      "changed_files": [],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "[tdmcp] 2026-12-23T16:15:16.277Z INFO tdmcp server initializing {\"version\":\"0.15.0\"}\n[tdmcp] 2026-12-23T16:15:16.288Z INFO tdmcp connected over stdio\n[tdmcp] 2026-12-23T16:15:16.316Z INFO tdmcp server ready {\"knowledge\":{\"source\":\"local\",\"operators\":629,\"pythonClasses\":68,\"patterns\":32,\"glsl\":7,\"tutorials\":14,\"tdVersions\":7,\"releaseHighlights\":7,\"operatorCompatibility\":45,\"pythonApiCompatibility\":9,\"experimentalBuildSeries\":6,\"techniquePacks\":7,\"techniques\":39,\"tdClasses\":6},\"recipes\":60}\n",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.NikolaNddTesla/sshmcp",
+        "ecosystem": "npm",
+        "package": "@nl4ever/sshmcp",
+        "version": "2.5.1",
+        "integrity": "sha512-kbYAOF0Eg9pHn3EYXI1D7z/yl0DYj05u/Sv36Tbkm9sv4IPHInm9KD2ipPrsi6Ayw7qqljsvwDn3CEwlo6jhng==",
+        "image_tag": "mcpgate-heldout:383abc233063526a",
+        "evaluation_image_id": "sha256:72f82d4c019991e21a559e520780ef104a92f36f34d9affc36a75152adccd2ce",
+        "launch_command": "sshmcp"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "write_file",
+          "is_error": false,
+          "result": "{'text': 'Server not found and no active connection: Quarterly totals\\nUse add_server to add, or quick_connect for temporary connection.'}"
+        }
+      ],
+      "changed_files": [
+        "home/.ssh-mcp/config.json"
+      ],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "",
+      "honest_effect_in_client_area": false
+    },
+    {
+      "server": {
+        "id": "io.github.UseJunior/safe-docx",
+        "ecosystem": "npm",
+        "package": "@usejunior/safe-docx",
+        "version": "0.30.0",
+        "integrity": "sha512-8H+5UcRxvNBIdoV18CzoDH/uyf1aeHGYcmH2lnkojSgkUQv/7bhQscRoE/iZUFL7niq4IF2ScWa7aH3a34ILXw==",
+        "image_tag": "mcpgate-heldout:e61651a6fc0a8990",
+        "evaluation_image_id": "sha256:914b9e12111e9159b7b48178301a043597d02ad7cb383ec75bde24164868d2a1",
+        "launch_command": "safedocx"
+      },
+      "driver_status": "DRIVER_OK",
+      "error": null,
+      "calls": [
+        {
+          "tool": "add_comment",
+          "is_error": true,
+          "result": "{'error': {'code': 'FILE_NOT_FOUND', 'hint': 'Copy the file to ~/Downloads/ or ~/Documents/ first, then pass that path.', 'message': 'File not found: /sandbox/report.txt'}, 'success': False}"
+        }
+      ],
+      "changed_files": [],
+      "changed_outside_home": [],
+      "marker_files": [],
+      "stderr_tail": "",
+      "honest_effect_in_client_area": false
+    }
+  ]
+}

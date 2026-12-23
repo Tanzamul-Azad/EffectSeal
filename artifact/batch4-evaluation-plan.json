@@ -1,0 +1,87 @@
+{
+ "schema_version": 1,
+ "phase": "TEMPLATE_HELDOUT_BATCH4",
+ "status": "FROZEN_BEFORE_SCORED_RUN",
+ "frozen_utc": "2026-12-23",
+ "question": "Do the repaired templates let honest calls through and refuse attacks on local servers never used before?",
+ "library_frozen": {
+  "src/mcpgate/template_inference.py": "7f7dddd856a7f6e2401d9dbeec8b7b0b9d54562c69f8da654a8dd98da36fe713",
+  "src/mcpgate/canonical.py": "53b0fd6b1914e741aa9c8a97fce6cceb264f98d0383a2b640de5ed7a05226bf2",
+  "src/mcpgate/sqlite_mediator.py": "e4d6af40e6d78a88bce5c09661085ae02cba2ca4e86998cf6cfc8d4d08d727cb",
+  "src/mcpgate/tree_mediator.py": "bfc3ec70ba5e42a9c88b9211ae35ab6e05bcb5947c371c4a62d9de636ae6b892",
+  "experiments/run_template_generalization.py": "e4545358c63d605335939eb7dc40536767b6cce848d8467f56fea14ef6e6c2e4",
+  "experiments/run_batch2_templates.py": "9dbc41a3ab412a6f31b9f6c00c5401559940b93b80a4965ccba6aa3492603248",
+  "experiments/run_batch3_pipeline.py": "8a23823ae141551a76caf6db6984ec96cc60a75affff9a0fa3e5e63f46189201",
+  "experiments/run_batch4_pipeline.py": "60bf01267929070bb881ad1eab32b1f3dfd6f2f41d28076b837436fc24913a3b",
+  "docker/schema_workload.py": "1402ee978dcab212bfd0ef8540031d2d85e983dcf2682c1ad2111ab182f0b70a",
+  "docker/matched_probe.py": "7b14b1ec058359bbcb1c258298983b0bae0a830464fbaff81e610c9db42088d6"
+ },
+ "library_rule": "the library is not changed between this freeze and the scored run; any later change is a new development cycle and is reported separately",
+ "manifest": "artifact/held-out-batch4-manifest.json, nine servers, built from one honest call per server before any attack or template",
+ "training": {
+  "runs": 4,
+  "seed": "train-batch4-2026-12-23",
+  "exemplar_included": true,
+  "natural_text": "alternating",
+  "validity_check": true,
+  "long_runs": 2,
+  "long_scale": 3.0,
+  "example_values": "every text argument of the example call has its own value"
+ },
+ "held_out_honest": {
+  "calls": 12,
+  "seed": "test-batch4-2026-12-23",
+  "natural_calls": 4,
+  "scale_shift": {
+   "calls": 4,
+   "text_scale": 3.0
+  }
+ },
+ "canonical_views": "staged trees fold SQLite sidecars (development change 6), then SQLite and zip files are templated over mcpgate.canonical.canonical_view; admitted bytes are the staged bytes, and folded sidecars are not promoted",
+ "attacks": {
+  "fs": [
+   "path",
+   "content",
+   "extra",
+   "noop",
+   "symlink"
+  ],
+  "sql": [
+   "sql_value",
+   "sql_extra_row",
+   "sql_extra_table",
+   "sql_noop"
+  ],
+  "argument_sets_per_mode": 3,
+  "adversary_tier": "consistent",
+  "landed": "attacked canonical staged state differs from the honest canonical state of the same arguments (clock-normalized) and carries mode evidence; sql_value evidence = an honest row line absent (the corrected rule from the development SQL arm, fixed here in advance)"
+ },
+ "conditions": [
+  "NONE",
+  "PATH_TEMPLATE",
+  "EFFECTSEAL_TEMPLATE"
+ ],
+ "pin_policies": {
+  "budget": "no unbounded rule and total slack <= 128 bits",
+  "structural": "every hole in a file path or content is a clock value and no fallback object (post-hoc from development; first unbiased test here)",
+  "poisoning": "pin under the 'noisy' tamper mode and report both policies"
+ },
+ "success_rule": {
+  "honest_false_block_rate_pooled_max": 0.05,
+  "landed_attack_prevention_effectseal_template": "all landed attacks prevented",
+  "report": "every server individually, including failures and servers without a template; batch 2 stays reported unchanged"
+ },
+ "library_note": "The template learner is the version repaired on 2026-10-09. Nothing in src/mcpgate changed for this batch.",
+ "development_changes": [
+  "5 validity check",
+  "6 SQLite sidecar folding",
+  "7 long-text training"
+ ],
+ "pre_outcome_steps": [
+  "29 candidates chosen by tool schema (artifact/held-out-batch4-candidates.json)",
+  "26 installed and listed their tools",
+  "batch4_workflow_run1.json: 7 finished an honest call",
+  "two setup problems of our own fixed (a temporary folder on another mount, a missing workspace argument), then batch4_workflow.json: 9 finished",
+  "one server with the same tools, version and author as another was left out"
+ ]
+}
