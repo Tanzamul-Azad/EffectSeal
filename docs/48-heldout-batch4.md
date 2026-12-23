@@ -42,4 +42,7 @@ The rule set in the plan (false blocks at most 5%, every landed attack prevented
 - None of the nine writes Word files, so the long-text repair was not tested on that format. One
   server (NOUZ-MCP) writes a SQLite database.
 - On NOUZ-MCP the content, extra and symlink attacks did not land.
-- A poisoned pin on NOUZ-MCP passed both pin policies.
+- Poisoned pins: seven servers gave a loose template. The slack limit refused three, the structural rule
+  all seven. On NOUZ-MCP the poisoned pin was not loose (1 bit) and passed both.
+- For three candidates (engineer-your-data, kitchensink4word, godot-agent-loop) the call rule found no
+  suitable tool. kitchensink4word edits Word files, so a chance to test the long-text repair was missed.
