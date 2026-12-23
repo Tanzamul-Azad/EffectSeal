@@ -1,0 +1,656 @@
+{
+  "old_runs": [
+    "network_matched_20261009-220747",
+    "network_matched_20261009-223210"
+  ],
+  "new_runs": [
+    "network_matched_20261223-215908",
+    "network_matched_20261223-215915"
+  ],
+  "groups": [
+    {
+      "servers": [
+        {
+          "name": "io.github.mysplitifi/splitifi-mcp",
+          "inputs_changed": true,
+          "old": {
+            "template": true,
+            "slack": 328.004,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              60,
+              84
+            ],
+            "fields": [
+              24,
+              48
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 3.17,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "name": "io.github.TeleAI-UAGI/telemem",
+          "inputs_changed": false,
+          "old": {
+            "template": true,
+            "slack": 0.0,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              72,
+              72
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 0.0,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              72,
+              72
+            ]
+          }
+        },
+        {
+          "name": "io.github.codespar/mcp-circle",
+          "inputs_changed": false,
+          "old": {
+            "template": true,
+            "slack": 1.585,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              24,
+              24
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 1.585,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "name": "io.github.cogdepot/cogdepot",
+          "inputs_changed": false,
+          "old": {
+            "template": true,
+            "slack": 482.631,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              96,
+              96
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 482.631,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              96,
+              96
+            ]
+          }
+        },
+        {
+          "name": "io.github.chemic/indiebob",
+          "inputs_changed": false,
+          "old": {
+            "template": true,
+            "slack": 2.585,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              48,
+              48
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 2.585,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "name": "dev.clusteragent/cluster-mcp",
+          "inputs_changed": false,
+          "old": {
+            "template": true,
+            "slack": 1.585,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              48,
+              48
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 1.585,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              48,
+              48
+            ]
+          }
+        },
+        {
+          "name": "io.github.setluca/luca-mcp",
+          "inputs_changed": false,
+          "old": {
+            "template": false,
+            "reason": "only 1 honest pin runs"
+          },
+          "new": {
+            "template": false,
+            "reason": "only 1 honest pin runs"
+          }
+        },
+        {
+          "name": "tools.engram/engram",
+          "inputs_changed": false,
+          "old": {
+            "template": false,
+            "reason": "exemplar did not reproduce"
+          },
+          "new": {
+            "template": false,
+            "reason": "exemplar did not reproduce"
+          }
+        },
+        {
+          "name": "io.github.codespar/mcp-asaas",
+          "inputs_changed": false,
+          "old": {
+            "template": true,
+            "slack": 5.755,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              72,
+              72
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 5.755,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              72,
+              72
+            ]
+          }
+        },
+        {
+          "name": "com.boostedchat/travel",
+          "inputs_changed": true,
+          "old": {
+            "template": true,
+            "slack": 690.863,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              180,
+              192
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 11.2,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              192,
+              192
+            ]
+          }
+        },
+        {
+          "name": "io.opentweet/mcp",
+          "inputs_changed": false,
+          "old": {
+            "template": true,
+            "slack": 2.807,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              60,
+              60
+            ],
+            "fields": [
+              0,
+              0
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 2.807,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              60,
+              60
+            ],
+            "fields": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "com.dustforge/demipass",
+          "inputs_changed": false,
+          "old": {
+            "template": true,
+            "slack": 2.585,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              48,
+              48
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 2.585,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              48,
+              48
+            ]
+          }
+        }
+      ],
+      "old_total": {
+        "templates": [
+          10,
+          12
+        ],
+        "honest": [
+          120,
+          120
+        ],
+        "fixed": [
+          792,
+          816
+        ],
+        "fields": [
+          612,
+          648
+        ]
+      },
+      "new_total": {
+        "templates": [
+          10,
+          12
+        ],
+        "honest": [
+          120,
+          120
+        ],
+        "fixed": [
+          816,
+          816
+        ],
+        "fields": [
+          648,
+          648
+        ]
+      }
+    },
+    {
+      "servers": [
+        {
+          "name": "io.bighub/mcp",
+          "inputs_changed": false,
+          "old": {
+            "template": true,
+            "slack": 0.0,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              60,
+              60
+            ],
+            "fields": [
+              0,
+              0
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 0.0,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              60,
+              60
+            ],
+            "fields": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "io.github.codespar/mcp-inter-bank",
+          "inputs_changed": false,
+          "old": {
+            "template": true,
+            "slack": 48.355,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              36,
+              36
+            ],
+            "fields": [
+              192,
+              192
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 48.355,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              36,
+              36
+            ],
+            "fields": [
+              192,
+              192
+            ]
+          }
+        },
+        {
+          "name": "io.github.codespar/mcp-conekta",
+          "inputs_changed": true,
+          "old": {
+            "template": true,
+            "slack": 332.004,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              108,
+              120
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 6.585,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              120,
+              120
+            ]
+          }
+        },
+        {
+          "name": "io.github.index365usa/index365",
+          "inputs_changed": false,
+          "old": {
+            "template": true,
+            "slack": 1.585,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              24,
+              24
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 1.585,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              84,
+              84
+            ],
+            "fields": [
+              24,
+              24
+            ]
+          }
+        },
+        {
+          "name": "com.opedd/opedd-mcp",
+          "inputs_changed": false,
+          "old": {
+            "template": true,
+            "slack": 489.472,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              48,
+              48
+            ],
+            "fields": [
+              0,
+              0
+            ]
+          },
+          "new": {
+            "template": true,
+            "slack": 475.472,
+            "honest": [
+              12,
+              12
+            ],
+            "fixed": [
+              48,
+              48
+            ],
+            "fields": [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "old_total": {
+        "templates": [
+          5,
+          5
+        ],
+        "honest": [
+          60,
+          60
+        ],
+        "fixed": [
+          312,
+          312
+        ],
+        "fields": [
+          324,
+          336
+        ]
+      },
+      "new_total": {
+        "templates": [
+          5,
+          5
+        ],
+        "honest": [
+          60,
+          60
+        ],
+        "fixed": [
+          312,
+          312
+        ],
+        "fields": [
+          336,
+          336
+        ]
+      }
+    }
+  ]
+}
